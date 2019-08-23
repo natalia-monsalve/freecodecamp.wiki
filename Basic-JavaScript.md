@@ -1,5 +1,3 @@
-# Javascript Algorithms And Data Structures Certification (300 hours)
-## Basic JavaScript
 ### Introduction to JavaScript
 
 <details><summary><b>1. Comment Your JavaScript Code</b></summary>
