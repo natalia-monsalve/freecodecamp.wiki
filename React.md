@@ -617,7 +617,7 @@ React components are passed into `ReactDOM.render()` a little differently than J
 
 Both the `Fruits` and `Vegetables` components are defined for you behind the scenes. Render both components as children of the `TypesOfFood` component, then render `TypesOfFood` to the DOM. There is a `div` with `id='challenge-node'` available for you to use.
 
-{% highlight jsx %}
+```JSX
 class TypesOfFood extends React.Component {
   constructor(props) {
     super(props);
@@ -635,11 +635,11 @@ class TypesOfFood extends React.Component {
 };
 
 // change code below this line
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class TypesOfFood extends React.Component {
   constructor(props) {
     super(props);
@@ -659,7 +659,7 @@ class TypesOfFood extends React.Component {
 
 // change code below this line
 ReactDOM.render(<TypesOfFood />, document.getElementById("challenge-node"));
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>13. Write a React Component from Scratch</b></summary>
@@ -672,13 +672,13 @@ Define a class `MyComponent` that extends `React.Component`. Its render method s
 
 Render this component to the DOM using `ReactDOM.render()`. There is a `div` with `id='challenge-node'` available for you to use.
 
-{% highlight jsx %}
+```JSX
 // change code below this line
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 // change code below this line
 class MyComponent extends React.Component {
   constructor(props) {
@@ -694,7 +694,7 @@ class MyComponent extends React.Component {
 }
 
 ReactDOM.render(<MyComponent />, document.getElementById("challenge-node"));
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>14. Pass Props to a Stateless Functional Component</b></summary>
@@ -719,7 +719,7 @@ It is standard to call this value `props` and when dealing with stateless functi
 
 There are `Calendar` and `CurrentDate` components in the code editor. When rendering `CurrentDate` from the `Calendar` component, pass in a property of `date` assigned to the current date from JavaScript's `Date` object. Then access this `prop` in the `CurrentDate` component, showing its value within the `p` tags. Note that for `prop` values to be evaluated as JavaScript, they must be enclosed in curly brackets, for instance `date={Date()}`.
 
-{% highlight jsx %}
+```JSX
 const CurrentDate = (props) => {
   return (
     <div>
@@ -745,11 +745,11 @@ class Calendar extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const CurrentDate = (props) => {
   return (
     <div>
@@ -775,7 +775,7 @@ class Calendar extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>15. Pass an Array as Props</b></summary>
@@ -802,7 +802,7 @@ Later, we will learn about other common methods to render arrays of data in Reac
 
 There are `List` and `ToDo` components in the code editor. When rendering each `List` from the `ToDo` component, pass in a `tasks` property assigned to an array of to-do tasks, for example `["walk dog", "workout"]`. Then access this `tasks` array in the `List` component, showing its value within the `p` element. Use `join(", ")` to display the `props.tasks` array in the `p` element as a comma separated list. Today's list should have at least 2 tasks and tomorrow's should have at least 3 tasks.
 
-{% highlight jsx %}
+```JSX
 const List= (props) => {
   { /* change code below this line */ }
   return <p>{}</p>
@@ -827,11 +827,11 @@ class ToDo extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const List= (props) => {
   { /* change code below this line */ }
   return <p>{props.tasks.join(', ')}</p>
@@ -856,7 +856,7 @@ class ToDo extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>16. Use Default Props</b></summary>
@@ -867,7 +867,7 @@ React also has an option to set default props. You can assign default props to a
 
 The code editor shows a `ShoppingCart` component. Define default props on this component which specify a prop `items` with a value of `0`.
 
-{% highlight jsx %}
+```JSX
 const ShoppingCart = (props) => {
   return (
     <div>
@@ -876,11 +876,11 @@ const ShoppingCart = (props) => {
   )
 };
 // change code below this line
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const ShoppingCart = (props) => {
   return (
     <div>
@@ -892,7 +892,7 @@ const ShoppingCart = (props) => {
 ShoppingCart.defaultProps = {
   items: 0
 }
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>17. Override Default Props</b></summary>
@@ -905,7 +905,7 @@ The `ShoppingCart` component now renders a child component `Items`. This `Items`
 
 **Note:** Remember that the syntax to add a prop to a component looks similar to how you add HTML attributes. However, since the value for `quantity` is an integer, it won't go in quotes but it should be wrapped in curly braces. For example, `{100}`. This syntax tells JSX to interpret the value within the braces directly as JavaScript.
 
-{% highlight jsx %}
+```JSX
 const Items = (props) => {
   return <h1>Current Quantity of Items in Cart: {props.quantity}</h1>
 }
@@ -924,11 +924,11 @@ class ShoppingCart extends React.Component {
     { /* change code above this line */ }
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const Items = (props) => {
   return <h1>Current Quantity of Items in Cart: {props.quantity}</h1>
 }
@@ -947,7 +947,7 @@ class ShoppingCart extends React.Component {
     { /* change code above this line */ }
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>18. Use PropTypes to Define the Props You Expect</b></summary>
@@ -968,7 +968,7 @@ In the example above, the `PropTypes.func` part checks that `handleClick` is a f
 
 Define `propTypes` for the `Items` component to require `quantity` as a prop and verify that it is of type `number`.
 
-{% highlight jsx %}
+```JSX
 const Items = (props) => {
   return <h1>Current Quantity of Items in Cart: {props.quantity}</h1>
 };
@@ -989,11 +989,11 @@ class ShoppingCart extends React.Component {
     return <Items />
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const Items = (props) => {
   return <h1>Current Quantity of Items in Cart: {props.quantity}</h1>
 };
@@ -1016,7 +1016,7 @@ class ShoppingCart extends React.Component {
     return <Items />
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>19. Access Props Using this.props</b></summary>
@@ -1029,7 +1029,7 @@ Anytime you refer to a class component within itself, you use the `this` keyword
 
 Render an instance of the `ReturnTempPassword` component in the parent component `ResetPassword`. Here, give `ReturnTempPassword` a prop of `tempPassword` and assign it a value of a string that is at least 8 characters long. Within the child, `ReturnTempPassword`, access the `tempPassword` prop within the `strong` tags to make sure the user sees the temporary password.
 
-{% highlight jsx %}
+```JSX
 class ReturnTempPassword extends React.Component {
   constructor(props) {
     super(props);
@@ -1064,11 +1064,11 @@ class ResetPassword extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class ReturnTempPassword extends React.Component {
   constructor(props) {
     super(props);
@@ -1103,7 +1103,7 @@ class ResetPassword extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>20. Review Using Props with Stateless Functional Components</b></summary>
@@ -1118,7 +1118,7 @@ A common pattern is to try to minimize statefulness and to create stateless func
 
 The code editor has a `CampSite` component that renders a `Camper` component as a child. Define the `Camper` component and assign it default props of `{ name: 'CamperBot' }`. Inside the `Camper` component, render any code that you want, but make sure to have one `p` element that includes only the `name` value that is passed in as a `prop`. Finally, define `propTypes` on the `Camper` component to require `name` to be provided as a prop and verify that it is of type `string`.
 
-{% highlight jsx %}
+```JSX
 class CampSite extends React.Component {
   constructor(props) {
     super(props);
@@ -1132,11 +1132,11 @@ class CampSite extends React.Component {
   }
 };
 // change code below this line
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class CampSite extends React.Component {
   constructor(props) {
     super(props);
@@ -1163,7 +1163,7 @@ Camper.defaultProps = {
 Camper.propTypes = {
   name: PropTypes.string.isRequired
 }
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>21. Create a Stateful Component</b></summary>
@@ -1184,7 +1184,7 @@ You have access to the `state` object throughout the life of your component. You
 
 There is a component in the code editor that is trying to render a `name` property from its `state`. However, there is no `state` defined. Initialize the component with `state` in the `constructor` and assign your name to a property of `name`.
 
-{% highlight jsx %}
+```JSX
 class StatefulComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1199,11 +1199,11 @@ class StatefulComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class StatefulComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1220,7 +1220,7 @@ class StatefulComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>22. Render State in the User Interface</b></summary>
@@ -1239,7 +1239,7 @@ In the code editor, `MyComponent` is already stateful. Define an `h1` tag in the
 
 **Note:** The `h1` should only render the value from `state` and nothing else. In JSX, any code you write with curly braces `{ }` will be treated as JavaScript. So to access the value from `state` just enclose the reference in curly braces.
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1257,11 +1257,11 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1279,7 +1279,7 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>23. Render State in the User Interface Another Way</b></summary>
@@ -1292,7 +1292,7 @@ In the `MyComponent` render method, define a `const` called `name` and set it eq
 
 Next, in the return statement, render this value in an `h1` tag using the variable `name`. Remember, you need to use the JSX syntax (curly braces for JavaScript) in the return statement.
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1313,11 +1313,11 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1338,7 +1338,7 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>24. Set State with this.setState</b></summary>
@@ -1359,7 +1359,7 @@ There is a `button` element in the code editor which has an `onClick()` handler.
 
 Click the button and watch the rendered state update. Don't worry if you don't fully understand how the click handler code works at this point. It's covered in upcoming challenges.
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1382,11 +1382,11 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1411,7 +1411,7 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>25. Bind 'this' to a Class Method</b></summary>
@@ -1430,7 +1430,7 @@ Next, add a click handler to the `button` element in the render method. It shoul
 
 Once you complete the above steps you should be able to click the button and see the item count increment in the HTML.
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1457,11 +1457,11 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1488,7 +1488,7 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>26. Use State to Toggle an Element</b></summary>
@@ -1505,7 +1505,7 @@ Finally, click the button to see the conditional rendering of the component base
 
 **Hint:** Don't forget to bind the `this` keyword to the method in the constructor!
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1536,11 +1536,11 @@ class MyComponent extends React.Component {
     }
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -1582,7 +1582,7 @@ class MyComponent extends React.Component {
     }
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>27. Write a Simple Counter</b></summary>
@@ -1595,7 +1595,7 @@ The `Counter` component keeps track of a `count` value in `state`. There are two
 
 **Note:** Make sure you don't modify the `classNames` of the buttons. Also, remember to add the necessary bindings for the newly-created methods in the constructor.
 
-{% highlight jsx %}
+```JSX
 class Counter extends React.Component {
   constructor(props) {
     super(props);
@@ -1620,11 +1620,11 @@ class Counter extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class Counter extends React.Component {
   constructor(props) {
     super(props);
@@ -1667,7 +1667,7 @@ class Counter extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>28. Create a Controlled Input</b></summary>
@@ -1686,7 +1686,7 @@ When you type in the input box, that text is processed by the `handleChange()` m
 
 Last but not least, don't forget to add the necessary bindings in the constructor.
 
-{% highlight jsx %}
+```JSX
 class ControlledInput extends React.Component {
   constructor(props) {
     super(props);
@@ -1712,11 +1712,11 @@ class ControlledInput extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class ControlledInput extends React.Component {
   constructor(props) {
     super(props);
@@ -1746,7 +1746,7 @@ class ControlledInput extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>29. Create a Controlled Form</b></summary>
@@ -1763,7 +1763,7 @@ We've added a button which submits the form. You can see it has the `type` set t
 
 Finally, create an `h1` tag after the `form` which renders the `submit` value from the component's `state`. You can then type in the form and click the button (or press enter), and you should see your input rendered to the page.
 
-{% highlight jsx %}
+```JSX
 class MyForm extends React.Component {
   constructor(props) {
     super(props);
@@ -1800,11 +1800,11 @@ class MyForm extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyForm extends React.Component {
   constructor(props) {
     super(props);
@@ -1844,7 +1844,7 @@ class MyForm extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>30. Pass State as Props to Child Components</b></summary>
@@ -1859,7 +1859,7 @@ This pattern illustrates some important paradigms in React. The first is _unidir
 
 The `MyApp` component is stateful and renders a `Navbar` component as a child. Pass the `name` property in its `state` down to the child component, then show the `name` in the `h1` tag that's part of the `Navbar` render method.
 
-{% highlight jsx %}
+```JSX
 class MyApp extends React.Component {
   constructor(props) {
     super(props);
@@ -1888,11 +1888,11 @@ class Navbar extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyApp extends React.Component {
   constructor(props) {
     super(props);
@@ -1921,7 +1921,7 @@ class Navbar extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>31. Pass a Callback as Props</b></summary>
@@ -1934,7 +1934,7 @@ There are three components outlined in the code editor. The `MyApp` component is
 
 Next, add `RenderInput` to the render method in `MyApp`, then create a prop called `input` and pass the `inputValue` from `state` to it. Once you are finished you will be able to type in the `input` field in the `GetInput` component, which then calls the handler method in its parent via props. This updates the input in the `state` of the parent, which is passed as props to both children. Observe how the data flows between the components and how the single source of truth remains the `state` of the parent component. Admittedly, this example is a bit contrived, but should serve to illustrate how data and callbacks can be passed between React components.
 
-{% highlight jsx %}
+```JSX
 class MyApp extends React.Component {
   constructor(props) {
     super(props);
@@ -1988,11 +1988,11 @@ class RenderInput extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyApp extends React.Component {
   constructor(props) {
     super(props);
@@ -2047,7 +2047,7 @@ class RenderInput extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>32. Use the Lifecycle Method componentWillMount</b></summary>
@@ -2074,7 +2074,7 @@ The next several lessons will cover some of the basic use cases for these lifecy
 
 The `componentWillMount()` method is called before the `render()` method when a component is being mounted to the DOM. Log something to the console within `componentWillMount()` - you may want to have your browser console open to see the output.
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -2088,11 +2088,11 @@ class MyComponent extends React.Component {
     return <div />
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -2106,7 +2106,7 @@ class MyComponent extends React.Component {
     return <div />
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>33. Use the Lifecycle Method componentDidMount</b></summary>
@@ -2119,7 +2119,7 @@ The best practice with React is to place API calls or any calls to your server i
 
 There is a mock API call in `componentDidMount()`. It sets state after 2.5 seconds to simulate calling a server to retrieve data. This example requests the current total active users for a site. In the render method, render the value of `activeUsers` in the `h1`. Watch what happens in the preview, and feel free to change the timeout to see the different effects.
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -2142,11 +2142,11 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -2169,7 +2169,7 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>34. Add Event Listeners</b></summary>
@@ -2184,7 +2184,7 @@ Attach an event listener in the `componentDidMount()` method for `keydown` event
 
 Then, in `componentWillUnmount()`, remove this same event listener. You can pass the same arguments to `document.removeEventListener()`. It's good practice to use this lifecycle method to do any clean up on React components before they are unmounted and destroyed. Removing event listeners is an example of one such clean up action.
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -2220,11 +2220,11 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -2260,7 +2260,7 @@ class MyComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>35. Manage Updates with Lifecycle Methods</b></summary>
@@ -2277,7 +2277,7 @@ Next, add `componentDidUpdate()` in the `Dialog` component, and log a statement 
 
 **Note:** You'll need to write the lifecycle methods as normal functions and not as arrow functions to pass the tests (there is also no advantage to writing lifecycle methods as arrow functions).
 
-{% highlight jsx %}
+```JSX
 class Dialog extends React.Component {
   constructor(props) {
     super(props);
@@ -2315,11 +2315,11 @@ class Controller extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class Dialog extends React.Component {
   constructor(props) {
     super(props);
@@ -2363,6 +2363,6 @@ class Controller extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
