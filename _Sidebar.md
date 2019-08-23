@@ -10,7 +10,7 @@
 
 ### Javascript Algorithms And Data Structures Certification (300 hours)
 1. [Basic JavaScript](https://github.com/NatMon/freecodecamp/wiki/Basic-JavaScript)
-2. ES6
+2. [ES6](https://github.com/NatMon/freecodecamp/wiki/ES6)
 3. Regular Expressions
 4. [Debugging](https://github.com/NatMon/freecodecamp/wiki/Debugging) 
 5. Basic Data Structures
