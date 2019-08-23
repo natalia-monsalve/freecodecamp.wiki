@@ -135,7 +135,7 @@ As you would expect, `ReactDOM.render()` must be called after the JSX element de
 
 The code editor has a simple JSX component. Use the `ReactDOM.render()` method to render this component to the page. You can pass defined JSX elements directly in as the first argument and use `document.getElementById()` to select the DOM node to render them to. There is a `div` with `id='challenge-node'` available for you to use. Make sure you don't change the `JSX` constant.
 
-{% highlight jsx %}
+```JSX
 const JSX = (
   <div>
     <h1>Hello World</h1>
@@ -143,11 +143,11 @@ const JSX = (
   </div>
 );
 // change code below this line
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const JSX = (
   <div>
     <h1>Hello World</h1>
@@ -156,7 +156,7 @@ const JSX = (
 );
 // change code below this line
 ReactDOM.render(JSX, document.getElementById('challenge-node'));
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>5. Define an HTML Class in JSX</b></summary>
@@ -173,26 +173,26 @@ In fact, the naming convention for all HTML attributes and event references in J
 
 Apply a class of `myDiv` to the `div` provided in the JSX code.
 
-{% highlight jsx %}
+```JSX
 const JSX = (
   <div>
     <h1>Add a class to this div</h1>
   </div>
 );
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const JSX = (
   <div className="myDiv">
     <h1>Add a class to this div</h1>
   </div>
 );
-{% endhighlight %}
+```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">6. Learn About Self-Closing JSX Tags</span></summary>
+<details><summary><b>6. Learn About Self-Closing JSX Tags</b></summary>
 
 So far, you’ve seen how JSX differs from HTML in a key way with the use of `className` vs. `class` for defining HTML classes.
 
@@ -208,7 +208,7 @@ In JSX, the rules are a little different. Any JSX element can be written with a 
 
 Fix the errors in the code editor so that it is valid JSX and successfully transpiles. Make sure you don't change any of the content - you only need to close tags where they are needed.
 
-{% highlight jsx %}
+```JSX
 const JSX = (
   <div>
     {/* remove comment and change code below this line
@@ -218,11 +218,11 @@ const JSX = (
     remove comment and change code above this line */}
   </div>
 );
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const JSX = (
   <div>
     <h2>Welcome to React!</h2> <br />
@@ -230,10 +230,11 @@ const JSX = (
     <hr />    
   </div>
 );
-{% endhighlight %}
+{
+```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">7. Create a Stateless Functional Component</span></summary>
+<details><summary><b>7. Create a Stateless Functional Component</b></summary>
 
 Components are the core of React. Everything in React is a component and here you will learn how to create one.
 
@@ -258,7 +259,7 @@ The code editor has a function called `MyComponent`. Complete this function so i
 
 **Note:** The text is considered a child of the `div` element, so you will not be able to use a self-closing tag.
 
-{% highlight jsx %}
+```JSX
 const MyComponent = function() {
   // change code below this line
 
@@ -266,11 +267,11 @@ const MyComponent = function() {
 
   // change code above this line
 }
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const MyComponent = function() {
   // change code below this line
   return (
@@ -278,10 +279,10 @@ const MyComponent = function() {
   );
   // change code above this line
 }
-{% endhighlight %}
+```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">8. Create a React Component</span></summary>
+<details><summary><b>8. Create a React Component</b></summary>
 
 The other way to define a React component is with the ES6 `class` syntax. In the following example, `Kitten` extends `React.Component`:
 
@@ -307,7 +308,7 @@ Also notice the `Kitten` class has a `constructor` defined within it that calls 
 
 `MyComponent` is defined in the code editor using class syntax. Finish writing the `render` method so it returns a `div` element that contains an `h1` with the text `Hello React!`.
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -320,11 +321,11 @@ class MyComponent extends React.Component {
     // change code above this line
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class MyComponent extends React.Component {
   constructor(props) {
     super(props);
@@ -339,10 +340,10 @@ class MyComponent extends React.Component {
     // change code above this line
   }
 };
-{% endhighlight %}
+```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">9. Create a Component with Composition</span></summary>
+<details><summary><b>9. Create a Component with Composition</b></summary>
 
 Now we will look at how we can compose multiple React components together. Imagine you are building an App and have created three components, a `Navbar`, `Dashboard`, and `Footer`.
 
@@ -366,7 +367,7 @@ In the code editor, there is a simple functional component called `ChildComponen
 
 **Note:** `ChildComponent` is defined with an ES6 arrow function because this is a very common practice when using React. However, know that this is just a function. If you aren't familiar with the arrow function syntax, please refer to the JavaScript section.
 
-{% highlight jsx %}
+```JSX
 const ChildComponent = () => {
   return (
     <div>
@@ -391,11 +392,11 @@ class ParentComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const ChildComponent = () => {
   return (
     <div>
@@ -420,10 +421,10 @@ class ParentComponent extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">10. Use React to Render Nested Components</span></summary>
+<details><summary><b>10. Use React to Render Nested Components</b></summary>
 
 The last challenge showed a simple way to compose two components, but there are many different ways you can compose components with React.
 
@@ -433,7 +434,7 @@ Component composition is one of React's powerful features. When you work with Re
 
 There are two functional components defined in the code editor, called `TypesOfFruit` and `Fruits`. Take the `TypesOfFruit` component and compose it, or _nest_ it, within the `Fruits` component. Then take the `Fruits` component and nest it within the `TypesOfFood` component. The result should be a child component, nested within a parent component, which is nested within a parent component of its own!
 
-{% highlight jsx %}
+```JSX
 const TypesOfFruit = () => {
   return (
     <div>
@@ -474,11 +475,11 @@ class TypesOfFood extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const TypesOfFruit = () => {
   return (
     <div>
@@ -519,7 +520,7 @@ class TypesOfFood extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">11. Compose React Components</span></summary>
