@@ -16,7 +16,7 @@ The most recent standardized version is called ECMAScript 6 (ES6), released in 2
 **Note**  
 Not all browsers support ES6 features. If you use ES6 in your own projects, you may need to use a program (transpiler) to convert your ES6 code into ES5 until browsers support ES6.
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">1. Explore Differences Between the var and let Keywords</span></summary>
+<details><summary><b>1. Explore Differences Between the var and let Keywords</b></summary>
 
 One of the biggest problems with declaring variables with the `var` keyword is that you can overwrite variable declarations without an error.
 
@@ -86,7 +86,7 @@ catTalk();
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">2. Compare Scopes of the var and let Keywords</span></summary>
+<details><summary><b>2. Compare Scopes of the var and let Keywords</b></summary>
 
 When you declare a variable with the `var` keyword, it is declared globally, or locally if declared inside a function.
 
@@ -189,7 +189,7 @@ function checkScope() {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">3. Declare a Read-Only Variable with the const Keyword</span></summary>
+<details><summary><b>3. Declare a Read-Only Variable with the const Keyword</b></summary>
 
 `let` is not the only new way to declare variables. In ES6, you can also declare variables using the `const` keyword.
 
@@ -244,7 +244,7 @@ printManyTimes("freeCodeCamp");
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">4. Mutate an Array Declared with const</span></summary>
+<details><summary><b>4. Mutate an Array Declared with const</b></summary>
 
 The `const` declaration has many use cases in modern JavaScript.
 
@@ -295,7 +295,7 @@ editInPlace();
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">5. Prevent Object Mutation</span></summary>
+<details><summary><b>5. Prevent Object Mutation</b></summary>
 
 As seen in the previous challenge, `const` declaration alone doesn't really protect your data from mutation. To ensure your data doesn't change, JavaScript provides a function `Object.freeze` to prevent data mutation.
 
@@ -360,7 +360,7 @@ const PI = freezeObj();
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">6. Use Arrow Functions to Write Concise Anonymous Functions</span></summary>
+<details><summary><b>6. Use Arrow Functions to Write Concise Anonymous Functions</b></summary>
 
 In JavaScript, we often don't need to name our functions, especially when passing a function as an argument to another function. Instead, we create inline functions. We don't need to name these functions because we do not reuse them anywhere else.
 
@@ -408,7 +408,7 @@ const magic = () => new Date();
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">7. Write Arrow Functions with Parameters</span></summary>
+<details><summary><b>7. Write Arrow Functions with Parameters</b></summary>
 
 Just like a normal function, you can pass arguments into arrow functions.
 
@@ -442,7 +442,7 @@ console.log(myConcat([1, 2], [3, 4, 5]));
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">8. Write Higher Order Arrow Functions</span></summary>
+<details><summary><b>8. Write Higher Order Arrow Functions</b></summary>
 
 It's time we see how powerful arrow functions are when processing data.
 
@@ -501,7 +501,7 @@ console.log(squaredIntegers);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">9. Set Default Parameters for Your Functions</span></summary>
+<details><summary><b>9. Set Default Parameters for Your Functions</b></summary>
 
 In order to help us create more flexible functions, ES6 introduces _default parameters_ for functions.
 
@@ -590,7 +590,7 @@ console.log(sum(1, 2, 3)); // 6
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">11. Use the Spread Operator to Evaluate Arrays In-Place</span></summary>
+<details><summary><b>11. Use the Spread Operator to Evaluate Arrays In-Place</b></summary>
 
 ES6 introduces the _spread operator_, which allows us to expand arrays and other expressions in places where multiple parameters or elements are expected.
 
@@ -645,7 +645,7 @@ console.log(arr2);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">12. Use Destructuring Assignment to Assign Variables from Objects</span></summary>
+<details><summary><b>12. Use Destructuring Assignment to Assign Variables from Objects</b></summary>
 
 We saw earlier how spread operator can effectively spread, or unpack, the contents of the array.
 
@@ -715,7 +715,7 @@ console.log(getTempOfTmrw(AVG_TEMPERATURES)); // should be 79
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">13. Use Destructuring Assignment to Assign Variables from Nested Objects</span></summary>
+<details><summary><b>13. Use Destructuring Assignment to Assign Variables from Nested Objects</b></summary>
 
 We can similarly destructure _nested_ objects into variables.
 
@@ -773,7 +773,7 @@ console.log(getMaxOfTmrw(LOCAL_FORECAST)); // should be 84.6
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">14. Use Destructuring Assignment to Assign Variables from Arrays</span></summary>
+<details><summary><b>14. Use Destructuring Assignment to Assign Variables from Arrays</b></summary>
 
 ES6 makes destructuring arrays as easy as destructuring objects.
 
@@ -826,7 +826,7 @@ console.log(b); // should be 8
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">15. Use Use Destructuring Assignment with the Rest Operator to Reassign Array Elements</span></summary>
+<details><summary><b>15. Use Use Destructuring Assignment with the Rest Operator to Reassign Array Elements</b></summary>
 
 In some situations involving array destructuring, we might want to collect the rest of the elements into a separate array.
 
@@ -877,7 +877,7 @@ console.log(source); // should be [1,2,3,4,5,6,7,8,9,10];
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">16. Use Destructuring Assignment to Pass an Object as a Function's Parameters</span></summary>
+<details><summary><b>16. Use Destructuring Assignment to Pass an Object as a Function's Parameters</b></summary>
 
 In some cases, you can destructure the object in a function argument itself.
 
@@ -957,7 +957,7 @@ console.log(half(stats)); // should be 28.015
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">17. Create Strings using Template Literals</span></summary>
+<details><summary><b>17. Create Strings using Template Literals</b></summary>
 
 A new feature of ES6 is the _template literal_. This is a special type of string that makes creating complex strings easier.
 
@@ -1045,7 +1045,7 @@ const resultDisplayArray = makeList(result.failure);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">18. Write Concise Object Literal Declarations Using Simple Fields</span></summary>
+<details><summary><b>18. Write Concise Object Literal Declarations Using Simple Fields</b></summary>
 
 ES6 adds some nice support for easily defining object literals.
 
@@ -1099,7 +1099,7 @@ console.log(createPerson("Zodiac Hasbro", 56, "male")); // returns a proper obje
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">19. Write Concise Declarative Functions with ES6</span></summary>
+<details><summary><b>19. Write Concise Declarative Functions with ES6</b></summary>
 
 When defining functions within objects in ES5, we have to use the keyword `function` as follows:
 
@@ -1158,7 +1158,7 @@ console.log(bicycle.gear);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">20. Use class Syntax to Define a Constructor Function</span></summary>
+<details><summary><b>20. Use class Syntax to Define a Constructor Function</b></summary>
 
 ES6 provides a new syntax to help create objects, using the keyword _class_.
 
@@ -1225,7 +1225,7 @@ console.log(carrot.name); // => should be 'carrot'
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">21. Use getters and setters to Control Access to an Object</span></summary>
+<details><summary><b>21. Use getters and setters to Control Access to an Object</b></summary>
 
 You can obtain values from an object, and set a value of a property within an object.
 
@@ -1318,7 +1318,7 @@ temp = thermos.temperature; // 26 in C
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">22. Understand the Differences Between import and require</span></summary>
+<details><summary><b>22. Understand the Differences Between import and require</b></summary>
 
 In the past, the function `require()` would be used to import the functions and code in external files and modules. While handy, this presents a problem: some files and modules are rather large, and you may only need certain code from those external resources.
 
@@ -1366,7 +1366,7 @@ capitalizeString("hello!");
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">23. Use export to Reuse a Code Block</span></summary>
+<details><summary><b>23. Use export to Reuse a Code Block</b></summary>
 
 In the previous challenge, you learned about `import` and how it can be leveraged to import small amounts of code from large files. In order for this to work, though, we must utilize one of the statements that goes with `import`, known as _export_. When we want some code - a function, or a variable - to be usable in another file, we must export it in order to import it into another file. Like `import`, `export` is a non-browser feature.
 
@@ -1411,7 +1411,7 @@ export const bar = "foo";
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">24. Use * to Import Everything from a File</span></summary>
+<details><summary><b>24. Use * to Import Everything from a File</b></summary>
 
 Suppose you have a file that you wish to import all of its contents into the current file. This can be done with the _import *_ syntax.
 
@@ -1448,7 +1448,7 @@ import * as object_with_any_name from "capitalize_strings";
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">25. Create an Export Fallback with export default</span></summary>
+<details><summary><b>25. Create an Export Fallback with export default</b></summary>
 
 In the `export` lesson, you learned about the syntax referred to as a _named export_. This allowed you to make multiple functions and variables available for use in other files.
 
@@ -1481,7 +1481,7 @@ export default function subtract(x,y) {return x - y;}
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">26. Import a Default Export</span></summary>
+<details><summary><b>26. Import a Default Export</b></summary>
 
 In the last challenge, you learned about `export default` and its uses. It is important to note that, to import a default export, you need to use a different `import` syntax.
 
