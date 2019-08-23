@@ -3375,7 +3375,7 @@ switchOfStuff(1);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">75. Multiple Identical Options in Switch Statements</span></summary>
+<details><summary><b>75. Multiple Identical Options in Switch Statements</b></summary>
 
 If the `break` statement is omitted from a `switch` statement's `case`, the following `case` statement(s) are executed until a `break` is encountered. If you have multiple inputs with the same output, you can represent them in a `switch` statement like this:
 
@@ -3449,7 +3449,7 @@ sequentialSizes(1);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">76. Replacing If Else Chains with Switch</span></summary>
+<details><summary><b>76. Replacing If Else Chains with Switch</b></summary>
 
 If you have many options to choose from, a `switch` statement can be easier to write than many chained `if`/`else if` statements. The following:
 
@@ -3539,7 +3539,7 @@ chainToSwitch(7);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">77. Returning Boolean Values from Functions</span></summary>
+<details><summary><b>77. Returning Boolean Values from Functions</b></summary>
 
 You may recall from [Comparison with the Equality Operator](https://learn.freecodecamp.org/waypoint-comparison-with-the-equality-operator) that all comparison operators return a boolean `true` or `false` value.
 
@@ -3594,7 +3594,7 @@ isLess(10, 15);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">78. Return Early Pattern for Functions</span></summary>
+<details><summary><b>78. Return Early Pattern for Functions</b></summary>
 
 When a `return` statement is reached, the execution of the current function stops and control returns to the calling location.
 
@@ -3653,7 +3653,7 @@ abTest(2,2);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">79. Counting Cards</span></summary>
+<details><summary><b>79. Counting Cards</b></summary>
 
 In the casino game Blackjack, a player can gain an advantage over the house by keeping track of the relative number of high and low cards remaining in the deck. This is called [Card Counting](https://en.wikipedia.org/wiki/Card_counting).
 
@@ -3729,7 +3729,7 @@ cc(2); cc(3); cc(7); cc('K'); cc('A');
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">80. Build JavaScript Objects</span></summary>
+<details><summary><b>80. Build JavaScript Objects</b></summary>
 
 You may have heard the term `object` before.
 
@@ -3807,7 +3807,7 @@ var myDog = {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">81. Accessing Object Properties with Dot Notation</span></summary>
+<details><summary><b>81. Accessing Object Properties with Dot Notation</b></summary>
 
 There are two ways to access the properties of an object: dot notation (`.`) and bracket notation (`[]`), similar to an array.
 
@@ -3859,7 +3859,7 @@ var shirtValue = testObj.shirt;    // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">82. Accessing Object Properties with Bracket Notation</span></summary>
+<details><summary><b>82. Accessing Object Properties with Bracket Notation</b></summary>
 
 The second way to access the properties of an object is bracket notation (`[]`). If the property of the object you are trying to access has a space in its name, you will need to use bracket notation.
 
@@ -3915,7 +3915,7 @@ var drinkValue = testObj['the drink'];    // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">83. Accessing Object Properties with Variables</span></summary>
+<details><summary><b>83. Accessing Object Properties with Variables</b></summary>
 
 Another use of bracket notation on objects is to access a property which is stored as the value of a variable. This can be very useful for iterating through an object's properties or when accessing a lookup table.
 
@@ -3981,7 +3981,7 @@ var player = testObj[playerNumber];   // Change this Line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">84. Updating Object Properties</span></summary>
+<details><summary><b>84. Updating Object Properties</b></summary>
 
 After you've created a JavaScript object, you can update its properties at any time just like you would update any other variable. You can use either dot or bracket notation to update.
 
@@ -4056,7 +4056,7 @@ myDog["name"] = "Happy Coder";
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">85. Add New Properties to a JavaScript Object</span></summary>
+<details><summary><b>85. Add New Properties to a JavaScript Object</b></summary>
 
 You can add new properties to existing JavaScript objects the same way you would modify them.
 
@@ -4122,7 +4122,7 @@ myDog.bark = "woof";
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">86. Delete Properties from a JavaScript Object</span></summary>
+<details><summary><b>86. Delete Properties from a JavaScript Object</b></summary>
 
 We can also delete properties from objects like this:
 
@@ -4184,7 +4184,7 @@ delete myDog["tails"];
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">87. Using Objects for Lookups</span></summary>
+<details><summary><b>87. Using Objects for Lookups</b></summary>
 
 Objects can be thought of as a key/value storage, like a dictionary. If you have tabular data, you can use an object to "lookup" values rather than a `switch` statement or an `if/else` chain. This is most useful when you know that your input data is limited to a certain range.
 
@@ -4272,7 +4272,7 @@ phoneticLookup("charlie");
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">88. Testing Objects for Properties</span></summary>
+<details><summary><b>88. Testing Objects for Properties</b></summary>
 
 Sometimes it is useful to check if the property of a given object exists or not. We can use the `.hasOwnProperty(propname)` method of objects to determine if that object has the given property name. `.hasOwnProperty()` returns `true` or `false` if the property is found or not.
 
@@ -4333,7 +4333,7 @@ checkObj("gift");
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">89. Manipulating Complex Objects</span></summary>
+<details><summary><b>89. Manipulating Complex Objects</b></summary>
 
 Sometimes you may want to store data in a flexible _Data Structure_. A JavaScript object is one way to handle flexible data. They allow for arbitrary combinations of _strings_, _numbers_, _booleans_, _arrays_, _functions_, and _objects_.
 
@@ -4428,7 +4428,7 @@ var myMusic = [
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">90. Accessing Nested Objects</span></summary>
+<details><summary><b>90. Accessing Nested Objects</b></summary>
 
 The sub-properties of objects can be accessed by chaining together the dot or bracket notation.
 
@@ -4492,7 +4492,7 @@ var gloveBoxContents = myStorage.car.inside["glove box"]; // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">91. Accessing Nested Arrays</span></summary>
+<details><summary><b>91. Accessing Nested Arrays</b></summary>
 
 As we have seen in earlier examples, objects can contain both nested objects and nested arrays. Similar to accessing nested objects, Array bracket notation can be chained to access nested arrays.
 
@@ -4580,7 +4580,7 @@ var secondTree = myPlants[1].list[1]; // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">92. Record Collection</span></summary>
+<details><summary><b>92. Record Collection</b></summary>
 
 You are given a JSON object representing a part of your musical album collection. Each album has several properties and a unique id number as its key. Not all albums have complete information.
 
@@ -4703,7 +4703,7 @@ updateRecords(5439, "artist", "ABBA");
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">93. Iterate with JavaScript While Loops</span></summary>
+<details><summary><b>93. Iterate with JavaScript While Loops</b></summary>
 
 You can run the same code multiple times by using a loop.
 
@@ -4747,7 +4747,7 @@ while (i < 5) {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">94. Iterate with JavaScript For Loops</span></summary>
+<details><summary><b>94. Iterate with JavaScript For Loops</b></summary>
 
 You can run the same code multiple times by using a loop.
 
@@ -4812,7 +4812,7 @@ for (i = 1; i <= 5 ; i++) {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">95. Iterate Odd Numbers With a For Loop</span></summary>
+<details><summary><b>95. Iterate Odd Numbers With a For Loop</b></summary>
 
 For loops don't have to iterate one at a time. By changing our `final-expression`, we can count by even numbers.
 
@@ -4867,7 +4867,7 @@ for (i = 1; i < 10; i += 2) {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">96. Count Backwards With a For Loop</span></summary>
+<details><summary><b>96. Count Backwards With a For Loop</b></summary>
 
 A for loop can also count backwards, so long as we can define the right conditions.
 
@@ -4924,7 +4924,7 @@ for (i = 9; i > 0; i -= 2) {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">97. Iterate Through an Array with a For Loop</span></summary>
+<details><summary><b>97. Iterate Through an Array with a For Loop</b></summary>
 
 A common task in JavaScript is to iterate through the contents of an array. One way to do that is with a `for` loop. This code will output each element of the array `arr` to the console:
 
@@ -4979,7 +4979,7 @@ for (i = 0; i < myArr.length; i++) {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">98. Nesting For Loops</span></summary>
+<details><summary><b>98. Nesting For Loops</b></summary>
 
 If you have a multi-dimensional array, you can use the same logic as the prior waypoint to loop through both the array and any sub-arrays. Here is an example:
 
@@ -5033,7 +5033,7 @@ multiplyAll([[1,2],[3,4],[5,6,7]]);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">99. Iterate with JavaScript Do...While Loops</span></summary>
+<details><summary><b>99. Iterate with JavaScript Do...While Loops</b></summary>
 
 You can run the same code multiple times by using a loop.
 
@@ -5113,7 +5113,7 @@ do {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">100. Profile Lookup</span></summary>
+<details><summary><b>100. Profile Lookup</b></summary>
 
 We have an array of objects representing different people in our contacts lists.
 
@@ -5214,7 +5214,7 @@ return "No such contact";
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">101. Generate Random Fractions with JavaScript</span></summary>
+<details><summary><b>101. Generate Random Fractions with JavaScript</b></summary>
 
 Random numbers are useful for creating random behavior.
 
@@ -5252,7 +5252,7 @@ function randomFraction() {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">102. Generate Random Whole Numbers with JavaScript</span></summary>
+<details><summary><b>102. Generate Random Whole Numbers with JavaScript</b></summary>
 
 It's great that we can generate random decimal numbers, but it's even more useful if we use it to generate random whole numbers.
 
@@ -5299,7 +5299,7 @@ function randomWholeNum() {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">103. Generate Random Whole Numbers within a Range</span></summary>
+<details><summary><b>103. Generate Random Whole Numbers within a Range</b></summary>
 
 Instead of generating a random number between zero and a given number like we did before, we can generate a random number that falls within a range of two specific numbers.
 
@@ -5358,7 +5358,7 @@ var myRandom = randomRange(5, 15);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">104. Use the parseInt Function</span></summary>
+<details><summary><b>104. Use the parseInt Function</b></summary>
 
 The `parseInt()` function parses a string and returns an integer. Here's an example:
 
@@ -5389,7 +5389,7 @@ convertToInteger("56");
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">105. Use the parseInt Function with a Radix</span></summary>
+<details><summary><b>105. Use the parseInt Function with a Radix</b></summary>
 
 The `parseInt()` function parses a string and returns an integer. It takes a second argument for the radix, which specifies the base of the number in the string. The radix can be an integer between 2 and 36.
 
@@ -5426,7 +5426,7 @@ convertToInteger("10011");
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">106. Use the Conditional (Ternary) Operator</span></summary>
+<details><summary><b>106. Use the Conditional (Ternary) Operator</b></summary>
 
 The _conditional operator_, also called the _ternary operator_, can be used as a one line if-else expression.
 
@@ -5477,7 +5477,7 @@ checkEqual(1, 2);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">107. Use Multiple Conditional (Ternary) Operators</span></summary>
+<details><summary><b>107. Use Multiple Conditional (Ternary) Operators</b></summary>
 
 In the previous challenge, you used a single `conditional operator`. You can also chain them together to check for multiple conditions.
 
