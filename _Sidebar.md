@@ -5,4 +5,7 @@ Javascript Algorithms And Data Structures Certification (300 hours)
 4. Debugging 
 
 Front End Libraries Certification (300 hours)
-1. React
+1. Bootstrap
+2. jQuery
+3. Saas
+4. React
