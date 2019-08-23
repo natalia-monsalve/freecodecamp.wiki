@@ -1,5 +1,5 @@
 Javascript Algorithms And Data Structures Certification (300 hours)
-Basic JavaScript
-ES6
-Regular Expressions
-Debugging 
+1. Basic JavaScript
+2. ES6
+3. Regular Expressions
+4. Debugging 
