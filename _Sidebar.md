@@ -5,4 +5,4 @@ Javascript Algorithms And Data Structures Certification (300 hours)
 4. Debugging 
 
 Front End Libraries Certification (300 hours)
-4. React
+1. React
