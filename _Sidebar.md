@@ -9,7 +9,7 @@
 8. Responsive Web Design Projects
 
 ### Javascript Algorithms And Data Structures Certification (300 hours)
-1. Basic JavaScript
+1. [Basic JavaScript](https://github.com/NatMon/freecodecamp/wiki/Basic-JavaScript)
 2. ES6
 3. Regular Expressions
 4. Debugging 
