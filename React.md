@@ -531,7 +531,7 @@ In the code editor, the `TypesOfFood` component is already rendering a component
 
 Nest two components inside of `Fruits` — first `NonCitrus`, and then `Citrus`. Both of these components are provided for you in the background. Next, nest the `Fruits` class component into the `TypesOfFood` component, below the `h1` header and above `Vegetables`. The result should be a series of nested components, which uses two different component types.
 
-{% highlight jsx %}
+```JSX
 class Fruits extends React.Component {
   constructor(props) {
     super(props);
@@ -564,11 +564,11 @@ class TypesOfFood extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 class Fruits extends React.Component {
   constructor(props) {
     super(props);
@@ -602,7 +602,7 @@ class TypesOfFood extends React.Component {
     );
   }
 };
-{% endhighlight %}
+```
 </details>
 
 <details><summary><b>12. Render a Class Component to the DOM</b></summary>
