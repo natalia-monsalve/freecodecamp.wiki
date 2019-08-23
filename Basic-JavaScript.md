@@ -1040,7 +1040,7 @@ lastNameLength = lastName.length;
 ```
 </details>
 
-<details><summary><b30. Use Bracket Notation to Find the First Character in a String</b></summary>
+<details><summary><b>30. Use Bracket Notation to Find the First Character in a String</b></summary>
 
 `Bracket notation` is a way to get a character at a specific `index` within a string.
 
