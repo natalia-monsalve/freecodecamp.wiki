@@ -2,7 +2,7 @@
 
 Regular expressions are special strings that represent a search pattern. Also known as "regex" or "regexp", they help programmers match, search, and replace text. Regular expressions can appear cryptic because a few characters have special meaning. The goal is to combine the symbols and text into a pattern that matches what you want, but only what you want. This section will cover the characters, a few shortcuts, and the common uses for writing regular expressions.
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">1. Using the Test Method</span></summary>
+<details><summary><b>1. Using the Test Method</b></summary>
 
 Regular expressions are used in programming languages to match parts of strings. You create patterns to help you do that matching.
 
@@ -36,7 +36,7 @@ let result = myRegex.test(myString); // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">2. Match Literal Strings</span></summary>
+<details><summary><b>2. Match Literal Strings</b></summary>
 
 In the last challenge, you searched for the word `"Hello"` using the regular expression `/Hello/`. That regex searched for a literal match of the string `"Hello"`. Here's another example searching for a literal match of the string `"Kevin"`:
 
@@ -76,7 +76,7 @@ let result = waldoRegex.test(waldoIsHiding);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">3. Match a Literal String with Different Possibilities</span></summary>
+<details><summary><b>3. Match a Literal String with Different Possibilities</b></summary>
 
 Using regexes like `/coding/`, you can look for the pattern `"coding"` in another string.
 
@@ -104,7 +104,7 @@ let result = petRegex.test(petString);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">4. Ignore Case While Matching</span></summary>
+<details><summary><b>4. Ignore Case While Matching</b></summary>
 
 Up until now, you've looked at regexes to do literal matches of strings. But sometimes, you might want to also match case differences.
 
@@ -131,7 +131,7 @@ let result = fccRegex.test(myString);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">5. Extract Matches</span></summary>
+<details><summary><b>5. Extract Matches</b></summary>
 
 So far, you have only been checking if a pattern exists or not within a string. You can also extract the actual matches you found with the `.match()` method.
 
@@ -165,7 +165,7 @@ let result = extractStr.match(codingRegex); // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">6. Find More Than the First Match</span></summary>
+<details><summary><b>6. Find More Than the First Match</b></summary>
 
 So far, you have only been able to extract or search a pattern once.
 
@@ -206,7 +206,7 @@ let result = twinkleStar.match(starRegex); // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">7. Match Anything with Wildcard Period</span></summary>
+<details><summary><b>7. Match Anything with Wildcard Period</b></summary>
 
 Sometimes you won't (or don't need to) know the exact characters in your patterns. Thinking of all words that match, say, a misspelling would take a long time. Luckily, you can save time using the wildcard character: `.`
 
@@ -239,7 +239,7 @@ let result = unRegex.test(exampleStr);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">8. Match Single Character with Multiple Possibilities</span></summary>
+<details><summary><b>8. Match Single Character with Multiple Possibilities</b></summary>
 
 You learned how to match literal patterns (`/literal/`) and wildcard character (`/./`). Those are the extremes of regular expressions, where one finds exact matches and the other matches everything. There are options that are a balance between the two extremes.
 
@@ -281,7 +281,7 @@ let result = quoteSample.match(vowelRegex); // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">9. Match Letters of the Alphabet</span></summary>
+<details><summary><b>9. Match Letters of the Alphabet</b></summary>
 
 You saw how you can use `character sets` to specify a group of characters to match, but that's a lot of typing when you need to match a large range of characters (for example, every letter in the alphabet). Fortunately, there is a built-in feature that makes this short and simple.
 
@@ -321,7 +321,7 @@ let result = quoteSample.match(alphabetRegex); // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">10. Match Numbers and Letters of the Alphabet</span></summary>
+<details><summary><b>10. Match Numbers and Letters of the Alphabet</b></summary>
 
 Using the hyphen (`-`) to match a range of characters is not limited to letters. It also works to match a range of numbers.
 
@@ -355,7 +355,7 @@ let result = quoteSample.match(myRegex); // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">11. Match Single Characters Not Specified</span></summary>
+<details><summary><b>11. Match Single Characters Not Specified</b></summary>
 
 So far, you have created a set of characters that you want to match, but you could also create a set of characters that you do not want to match. These types of character sets are called `negated character sets`.
 
@@ -382,7 +382,7 @@ let result = quoteSample.match(myRegex); // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">12. Match Characters that Occur One or More Times</span></summary>
+<details><summary><b>12. Match Characters that Occur One or More Times</b></summary>
 
 Sometimes, you need to match a character (or group of characters) that appears one or more times in a row. This means it occurs at least once, and may be repeated.
 
@@ -411,7 +411,7 @@ let result = difficultSpelling.match(myRegex);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">13. Match Characters that Occur Zero or More Times</span></summary>
+<details><summary><b>13. Match Characters that Occur Zero or More Times</b></summary>
 
 The last challenge used the plus `+` sign to look for characters that occur one or more times. There's also an option that matches characters that occur zero or more times.
 
@@ -446,7 +446,7 @@ let result = chewieQuote.match(chewieRegex);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">14. Find Characters with Lazy Matching</span></summary>
+<details><summary><b>14. Find Characters with Lazy Matching</b></summary>
 
 In regular expressions, a `greedy` match finds the longest possible part of a string that fits the regex pattern and returns it as a match. The alternative is called a `lazy` match, which finds the smallest possible part of the string that satisfies the regex pattern.
 
@@ -475,7 +475,7 @@ let result = text.match(myRegex);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">15. Find One or More Criminals in a Hunt</span></summary>
+<details><summary><b>15. Find One or More Criminals in a Hunt</b></summary>
 
 Time to pause and test your new regex writing skills. A group of criminals escaped from jail and ran away, but you don't know how many. However, you do know that they stay close together when they are around other people. You are responsible for finding all of the criminals at once.
 
@@ -526,7 +526,7 @@ console.log(matchedCriminals);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">16. Match Beginning String Patterns</span></summary>
+<details><summary><b>16. Match Beginning String Patterns</b></summary>
 
 Prior challenges showed that regular expressions can be used to look for a number of matches. They are also used to search for patterns in specific positions in strings.
 
@@ -561,7 +561,7 @@ let result = calRegex.test(rickyAndCal);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">17. Match Ending String Patterns</span></summary>
+<details><summary><b>17. Match Ending String Patterns</b></summary>
 
 In the last challenge, you learned to use the `caret` character to search for patterns at the beginning of strings. There is also a way to search for patterns at the end of strings.
 
@@ -596,7 +596,7 @@ let result = lastRegex.test(caboose);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">18. Match All Letters and Numbers</span></summary>
+<details><summary><b>18. Match All Letters and Numbers</b></summary>
 
 Using character classes, you were able to search for all letters of the alphabet with `[a-z]`. This kind of character class is common enough that there is a shortcut for it, although it includes a few extra characters as well.
 
@@ -634,7 +634,7 @@ let result = quoteSample.match(alphabetRegexV2).length;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">19. Match Everything But Letters and Numbers</span></summary>
+<details><summary><b>19. Match Everything But Letters and Numbers</b></summary>
 
 You've learned that you can use a shortcut to match alphanumerics `[A-Za-z0-9_]` using `\w`. A natural pattern you might want to search for is the opposite of alphanumerics.
 
@@ -667,7 +667,7 @@ let result = quoteSample.match(nonAlphabetRegex).length;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">20. Match All Numbers</span></summary>
+<details><summary><b>20. Match All Numbers</b></summary>
 
 You've learned shortcuts for common string patterns like alphanumerics. Another common pattern is looking for just digits or numbers.
 
@@ -692,7 +692,7 @@ let result = numString.match(numRegex).length;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">21. Match All Non-Numbers</span></summary>
+<details><summary><b>21. Match All Non-Numbers</b></summary>
 
 The last challenge showed how to search for digits using the shortcut `\d` with a lowercase `d`. You can also search for non-digits using a similar shortcut that uses an uppercase `D` instead.
 
@@ -717,7 +717,7 @@ let result = numString.match(noNumRegex).length;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">22. Restrict Possible Usernames</span></summary>
+<details><summary><b>22. Restrict Possible Usernames</b></summary>
 
 Usernames are used everywhere on the internet. They are what give users a unique identity on their favorite sites.
 
@@ -748,7 +748,7 @@ let result = userCheck.test(username);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">23. Match Whitespace</span></summary>
+<details><summary><b>23. Match Whitespace</b></summary>
 
 The challenges so far have covered matching letters of the alphabet and numbers. You can also match the whitespace or spaces between letters.
 
@@ -780,7 +780,7 @@ let result = sample.match(countWhiteSpace);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">24. Match Non-Whitespace Characters</span></summary>
+<details><summary><b>24. Match Non-Whitespace Characters</b></summary>
 
 You learned about searching for whitespace using `\s`, with a lowercase `s`. You can also search for everything except whitespace.
 
@@ -811,7 +811,7 @@ let result = sample.match(countNonWhiteSpace);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">25. Specify Upper and Lower Number of Matches</span></summary>
+<details><summary><b>25. Specify Upper and Lower Number of Matches</b></summary>
 
 Recall that you use the plus sign `+` to look for one or more characters and the asterisk `*` to look for zero or more characters. These are convenient but sometimes you want to match a certain range of patterns.
 
@@ -846,7 +846,7 @@ let result = ohRegex.test(ohStr);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">26. Specify Only the Lower Number of Matches</span></summary>
+<details><summary><b>26. Specify Only the Lower Number of Matches</b></summary>
 
 You can specify the lower and upper number of patterns with `quantity specifiers` using curly brackets. Sometimes you only want to specify the lower number of patterns with no upper limit.
 
@@ -883,7 +883,7 @@ let result = haRegex.test(haStr);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">27. Specify Exact Number of Matches</span></summary>
+<details><summary><b>27. Specify Exact Number of Matches</b></summary>
 
 You can specify the lower and upper number of patterns with `quantity specifiers` using curly brackets. Sometimes you only want a specific number of matches.
 
@@ -920,7 +920,7 @@ let result = timRegex.test(timStr);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">28. Check for All or None</span></summary>
+<details><summary><b>28. Check for All or None</b></summary>
 
 Sometimes the patterns you want to search for may have parts of it that may or may not exist. However, it may be important to check for them nonetheless.
 
@@ -955,7 +955,7 @@ let result = favRegex.test(favWord);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">29. Positive and Negative Lookahead</span></summary>
+<details><summary><b>29. Positive and Negative Lookahead</b></summary>
 
 `Lookaheads` are patterns that tell JavaScript to look-ahead in your string to check for patterns further along. This can be useful when you want to search for multiple patterns over the same string.
 
@@ -1003,7 +1003,7 @@ let result = pwRegex.test(sampleWord);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">30. Reuse Patterns Using Capture Groups</span></summary>
+<details><summary><b>30. Reuse Patterns Using Capture Groups</b></summary>
 
 Some patterns you search for will occur multiple times in a string. It is wasteful to manually repeat that regex. There is a better way to specify when you have multiple repeat substrings in your string.
 
@@ -1041,7 +1041,7 @@ let result = reRegex.test(repeatNum);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">31. Use Capture Groups to Search and Replace</span></summary>
+<details><summary><b>31. Use Capture Groups to Search and Replace</b></summary>
 
 Searching is useful. However, you can make searching even more powerful when it also changes (or replaces) the text you match.
 
@@ -1082,7 +1082,7 @@ let result = huhText.replace(fixRegex, replaceText);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">32. Remove Whitespace from Start and End</span></summary>
+<details><summary><b>32. Remove Whitespace from Start and End</b></summary>
 
 Sometimes whitespace characters around strings are not wanted but are there. Typical processing of strings is to remove the whitespace at the start and end of it.
 
