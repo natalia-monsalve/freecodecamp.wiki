@@ -390,7 +390,7 @@ myVar++;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">12. Decrement a Number with JavaScript</span></summary>
+<details><summary><b>12. Decrement a Number with JavaScript</b></summary>
 
 You can easily _decrement_ or decrease a variable by one with the `--` operator.
 
@@ -424,7 +424,7 @@ myVar--;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">13. Create Decimal Numbers with JavaScript</span></summary>
+<details><summary><b>13. Create Decimal Numbers with JavaScript</b></summary>
 
 We can store decimal numbers in variables too. Decimal numbers are sometimes referred to as _floating point_ numbers or _floats_.
 
@@ -451,7 +451,7 @@ var myDecimal = 5.7;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">14. Multiply Two Decimals with JavaScript</span></summary>
+<details><summary><b>14. Multiply Two Decimals with JavaScript</b></summary>
 
 In JavaScript, you can also perform calculations with decimal numbers, just like whole numbers.
 
@@ -472,7 +472,7 @@ var product = 2.0 * 2.5;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">15. Divide One Decimal by Another with JavaScript</span></summary>
+<details><summary><b>15. Divide One Decimal by Another with JavaScript</b></summary>
 
 Now let's divide one decimal by another.
 
@@ -490,7 +490,7 @@ var quotient = 4.4 / 2.0; // Fix this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">16. Finding a Remainder in JavaScript</span></summary>
+<details><summary><b>16. Finding a Remainder in JavaScript</b></summary>
 
 The _remainder_ operator `%` gives the remainder of the division of two numbers.
 
@@ -533,7 +533,7 @@ remainder = 11 % 3;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">17. Compound Assignment With Augmented Addition</span></summary>
+<details><summary><b>17. Compound Assignment With Augmented Addition</b></summary>
 
 In programming, it is common to use assignments to modify the contents of a variable. Remember that everything to the right of the equals sign is evaluated first, so we can say:
 
@@ -580,7 +580,7 @@ c += 7;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">18. Compound Assignment With Augmented Subtraction</span></summary>
+<details><summary><b>18. Compound Assignment With Augmented Subtraction</b></summary>
 
 Like the `+=` operator, `-=` subtracts a number from a variable.
 
@@ -621,7 +621,7 @@ c -= 1;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">19. Compound Assignment With Augmented Multiplication</span></summary>
+<details><summary><b>19. Compound Assignment With Augmented Multiplication</b></summary>
 
 The `*=` operator multiplies a variable by a number.
 
@@ -662,7 +662,7 @@ c *= 10;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">20. Compound Assignment With Augmented Division</span></summary>
+<details><summary><b>20. Compound Assignment With Augmented Division</b></summary>
 
 The `/=` operator divides a variable by another number.
 
@@ -703,7 +703,7 @@ c /= 11;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">21. Declare String Variables</span></summary>
+<details><summary><b>21. Declare String Variables</b></summary>
 
 Previously we have used the code
 
@@ -736,7 +736,7 @@ var myLastName = "Monsalve";
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">22. Escaping Literal Quotes in Strings</span></summary>
+<details><summary><b>22. Escaping Literal Quotes in Strings</b></summary>
 
 When you are defining a string you must start and end with a single or double quote. What happens when you need a literal quote: `"` or `'` inside of your string?
 
@@ -765,7 +765,7 @@ var myStr = "I am a \"double quoted\" string inside \"double quotes\"."; // Chan
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">23. Quoting Strings with Single Quotes</span></summary>
+<details><summary><b>23. Quoting Strings with Single Quotes</b></summary>
 
 _String_ values in JavaScript may be written with single or double quotes, as long as you start and end with the same type of quote. Unlike some other programming languages, single and double quotes work the same in JavaScript.
 
@@ -809,7 +809,7 @@ var myStr = '<a href="http://www.example.com" target="_blank">Link</a>';
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">24. Escape Sequences in Strings</span></summary>
+<details><summary><b>24. Escape Sequences in Strings</b></summary>
 
 Quotes are not the only characters that can be _escaped_ inside a string. There are two reasons to use escaping characters: First is to allow you to use characters you might not otherwise be able to type out, such as a backspace. Second is to allow you to represent multiple quotes in a string without JavaScript misinterpreting what you mean. We learned this in the previous challenge.
 
