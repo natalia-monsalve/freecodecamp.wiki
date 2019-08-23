@@ -2571,7 +2571,7 @@ class Colorful extends React.Component {
 
 In previous challenges, you learned how to inject JavaScript code into JSX code using curly braces, `{ }`, for tasks like accessing props, passing props, accessing state, inserting comments into your code, and most recently, styling your components. These are all common use cases to put JavaScript in JSX, but they aren't the only way that you can utilize JavaScript code in your React components.
 
-You can also write JavaScript directly in your `render` methods, before the `return` statement, _**without**_ inserting it inside of curly braces. This is because it is not yet within the JSX code. When you want to use a variable later in the JSX code _**inside**_ the `return` statement, you place the variable name inside curly braces.
+You can also write JavaScript directly in your `render` methods, before the `return` statement, _**without**_ inserting it inside of curly braces. This is because it is not yet within the JSX code. When you want to use a variable later in the JSX code _inside_ the `return` statement, you place the variable name inside curly braces.
 
 ---
 
