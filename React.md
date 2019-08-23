@@ -1,6 +1,6 @@
 ### Introduction to the React Challenges
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">1. Create a Simple JSX Element</span></summary>
+<details><summary><b>1. Create a Simple JSX Element</b></summary>
 
 **Intro:** React is an Open Source view library created and maintained by Facebook. It's a great tool to render the User Interface (UI) of modern web applications.
 
@@ -22,12 +22,12 @@ const JSX = <div></div>;
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const JSX = <h1>Hello JSX!</h1>;
 {% endhighlight %}
-</details>
+```
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">2. Create a Complex JSX Element</span></summary>
+<details><summary><b>2. Create a Complex JSX Element</b></summary>
 
 The last challenge was a simple example of JSX, but JSX can represent more complex HTML as well.
 
@@ -65,13 +65,13 @@ An `h1`, a `p`, and an unordered list that contains three `li` items. You can in
 
 **Note:** When rendering multiple elements like this, you can wrap them all in parentheses, but it's not strictly required. Also notice this challenge uses a `div` tag to wrap all the child elements within a single parent element. If you remove the `div`, the JSX will no longer transpile. Keep this in mind, since it will also apply when you return JSX elements in React components.
 
-{% highlight jsx %}
+```JSX
 // write your code here
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 // write your code here
 const JSX = 
 <div>
@@ -83,10 +83,10 @@ const JSX =
         <li>Third item</li>
     </ul>
 </div>;
-{% endhighlight %}
+```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">3. Add Comments in JSX</span></summary>
+<details><summary><b>3. Add Comments in JSX</b></summary>
 
 JSX is a syntax that gets compiled into valid JavaScript. Sometimes, for readability, you might need to add comments to your code. Like most programming languages, JSX has its own way to do this.
 
@@ -96,18 +96,18 @@ To put comments inside JSX, you use the syntax `{/* */}` to wrap around the comm
 
 The code editor has a JSX element similar to what you created in the last challenge. Add a comment somewhere within the provided `div` element, without modifying the existing `h1` or `p` elements.
 
-{% highlight jsx %}
+```JSX
 const JSX = (
   <div>
     <h1>This is a block of JSX</h1>
     <p>Here's a subtitle</p>
   </div>
 );
-{% endhighlight %}
+```
 
 **My Solution:**
 
-{% highlight jsx %}
+```JSX
 const JSX = (
   <div>
     <h1>This is a block of JSX</h1>
@@ -115,10 +115,10 @@ const JSX = (
     {/* This is a comment */}
   </div>
 );
-{% endhighlight %}
+```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">4. Render HTML Elements to the DOM</span></summary>
+<details><summary><b>4. Render HTML Elements to the DOM</b></summary>
 
 So far, you've learned that JSX is a convenient tool to write readable HTML within JavaScript. With React, we can render this JSX directly to the HTML DOM using React's rendering API known as ReactDOM.
 
@@ -154,7 +154,7 @@ ReactDOM.render(JSX, document.getElementById('challenge-node'));
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">5. Define an HTML Class in JSX</span></summary>
+<details><summary><b>5. Define an HTML Class in JSX</b></summary>
 
 Now that you're getting comfortable writing JSX, you may be wondering how it differs from HTML.
 
