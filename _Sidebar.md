@@ -12,7 +12,7 @@
 1. [Basic JavaScript](https://github.com/NatMon/freecodecamp/wiki/Basic-JavaScript)
 2. ES6
 3. Regular Expressions
-4. Debugging 
+4. [Debugging](https://github.com/NatMon/freecodecamp/wiki/Debugging) 
 5. Basic Data Structures
 6. Basic Algorithm Scripting
 7. Object Oriented Programming
