@@ -1,1 +1,1 @@
-Welcome to the FreeCodeCamp journal!
+Welcome to my FreeCodeCamp journal!
