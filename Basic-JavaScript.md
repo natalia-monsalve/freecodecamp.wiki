@@ -1588,7 +1588,7 @@ var removedFromMyArray = myArray.pop();
 ```
 </details>
 
-<details><b>43. Manipulate Arrays With shift()</b></summary>
+<details><summary><b>43. Manipulate Arrays With shift()</b></summary>
 
 `pop()` always removes the last element of an array. What if you want to remove the first?
 
