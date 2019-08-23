@@ -1,6 +1,8 @@
+# Javascript Algorithms And Data Structures Certification (300 hours)
+## Basic JavaScript
 ### Introduction to JavaScript
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">1. Comment Your JavaScript Code</span></summary>
+<details><summary><b>1. Comment Your JavaScript Code</b></summary>
 
 Comments are lines of code that JavaScript will intentionally ignore. Comments are a great way to leave notes to yourself and to other people who will later need to figure out what that code does.
 
@@ -36,7 +38,7 @@ of commenting */
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">2. Declare JavaScript Variables</span></summary>
+<details><summary><b>2. Declare JavaScript Variables</b></summary>
 
 In computer science, _data_ is anything that is meaningful to the computer. JavaScript provides seven different _data types_ which are `undefined`, `null`, `boolean`, `string`, `symbol`, `number`, and `object`.
 
@@ -81,7 +83,7 @@ var myName;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">3. Storing Values with the Assignment Operator</span></summary>
+<details><summary><b>3. Storing Values with the Assignment Operator</b></summary>
 
 In JavaScript, you can store a value in a variable with the _assignment_ operator.
 
@@ -125,7 +127,7 @@ b = a;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">4. Initializing Variables with the Assignment Operator</span></summary>
+<details><summary><b>4. Initializing Variables with the Assignment Operator</b></summary>
 
 It is common to _initialize_ a variable to an initial value in the same line as it is declared.
 
@@ -155,7 +157,7 @@ var a = 9;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">5. Understanding Uninitialized Variables</span></summary>
+<details><summary><b>5. Understanding Uninitialized Variables</b></summary>
 
 When JavaScript variables are declared, they have an initial value of `undefined`. If you do a mathematical operation on an `undefined` variable your result will be `NaN` which means _"Not a Number"_. If you concatenate a string with an `undefined` variable, you will get a literal _string_ of `"undefined"`.
 
@@ -192,7 +194,7 @@ c = c + " String!";
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">6. Understanding Case Sensitivity in Variables</span></summary>
+<details><summary><b>6. Understanding Case Sensitivity in Variables</b></summary>
 
 In JavaScript all variables and function names are case sensitive. This means that capitalization matters.
 
@@ -242,7 +244,7 @@ titleCaseOver = 9000;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">7. Add Two Numbers with JavaScript</span></summary>
+<details><summary><b>7. Add Two Numbers with JavaScript</b></summary>
 
 `Number` is a data type in JavaScript which represents numeric data.
 
@@ -271,7 +273,7 @@ var sum = 10 + 10;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">8. Subtract One Number from Another with JavaScript</span></summary>
+<details><summary><b>8. Subtract One Number from Another with JavaScript</b></summary>
 
 We can also subtract one number from another.
 
@@ -297,7 +299,7 @@ var difference = 45 - 33;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">9. Multiply Two Numbers with JavaScript</span></summary>
+<details><summary><b>9. Multiply Two Numbers with JavaScript</b></summary>
 
 We can also multiply one number by another.
 
@@ -324,7 +326,7 @@ var product = 8 * 10;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">10. Divide One Number by Another with JavaScript</span></summary>
+<details><summary><b>10. Divide One Number by Another with JavaScript</b></summary>
 
 We can also divide one number by another.
 
@@ -351,7 +353,7 @@ var quotient = 66 / 33;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">11. Increment a Number with JavaScript</span></summary>
+<details><summary><b>11. Increment a Number with JavaScript</b></summary>
 
 You can easily _increment_ or add one to a variable with the `++` operator.
 
