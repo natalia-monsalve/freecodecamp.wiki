@@ -28,7 +28,6 @@ const JSX = <div></div>;
 
 ```JSX
 const JSX = <h1>Hello JSX!</h1>;
-{% endhighlight %}
 ```
 </details>
 
