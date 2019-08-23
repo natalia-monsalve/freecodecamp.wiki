@@ -2383,9 +2383,9 @@ class OnlyEvens extends React.Component {
   }
   shouldComponentUpdate(nextProps, nextState) {
     console.log('Should I update?');
-     // change code below this line
+    // change code below this line
     return true;
-     // change code above this line
+    // change code above this line
   }
   componentWillReceiveProps(nextProps) {
     console.log('Receiving new props...');
