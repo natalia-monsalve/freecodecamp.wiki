@@ -521,7 +521,7 @@ class TypesOfFood extends React.Component {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">11. Compose React Components</span></summary>
+<details><summary><b>11. Compose React Components</b></summary>
 
 As the challenges continue to use more complex compositions with React components and JSX, there is one important point to note. Rendering ES6 style class components within other components is no different than rendering the simple components you used in the last few challenges. You can render JSX elements, stateless functional components, and ES6 class components within other components.
 
@@ -605,7 +605,7 @@ class TypesOfFood extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">12. Render a Class Component to the DOM</span></summary>
+<details><summary><b>12. Render a Class Component to the DOM</b></summary>
 
 You may remember using the ReactDOM API in an earlier challenge to render JSX elements to the DOM. The process for rendering React components will look very similar. The past few challenges focused on components and composition, so the rendering was done for you behind the scenes. However, none of the React code you write will render to the DOM without making a call to the ReactDOM API.
 
@@ -662,7 +662,7 @@ ReactDOM.render(<TypesOfFood />, document.getElementById("challenge-node"));
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">13. Write a React Component from Scratch</span></summary>
+<details><summary><b>13. Write a React Component from Scratch</b></summary>
 
 Now that you've learned the basics of JSX and React components, it's time to write a component on your own. React components are the core building blocks of React applications so it's important to become very familiar with writing them. Remember, a typical React component is an ES6 `class` which extends `React.Component`. It has a render method that returns HTML (from JSX) or `null`. This is the basic form of a React component. Once you understand this well, you will be prepared to start building more complex React projects.
 
@@ -697,7 +697,7 @@ ReactDOM.render(<MyComponent />, document.getElementById("challenge-node"));
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">14. Pass Props to a Stateless Functional Component</span></summary>
+<details><summary><b>14. Pass Props to a Stateless Functional Component</b></summary>
 
 The previous challenges covered a lot about creating and composing JSX elements, functional components, and ES6 style class components in React. With this foundation, it's time to look at another feature very common in React: **props**. In React, you can pass props, or properties, to child components. Say you have an `App` component which renders a child component called `Welcome` that is a stateless functional component. You can pass `Welcome` a `user` property by writing:
 
@@ -778,7 +778,7 @@ class Calendar extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">15. Pass an Array as Props</span></summary>
+<details><summary><b>15. Pass an Array as Props</b></summary>
 
 The last challenge demonstrated how to pass information from a parent component to a child component as `props` or properties. This challenge looks at how arrays can be passed as `props`. To pass an array to a JSX element, it must be treated as JavaScript and wrapped in curly braces.
 
@@ -859,7 +859,7 @@ class ToDo extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">16. Use Default Props</span></summary>
+<details><summary><b>16. Use Default Props</b></summary>
 
 React also has an option to set default props. You can assign default props to a component as a property on the component itself and React assigns the default prop if necessary. This allows you to specify what a prop value should be if no value is explicitly provided. For example, if you declare `MyComponent.defaultProps = { location: 'San Francisco' }`, you have defined a location prop that's set to the string `San Francisco`, unless you specify otherwise. React assigns default props if props are undefined, but if you pass `null` as the value for a prop, it will remain `null`.
 
@@ -895,7 +895,7 @@ ShoppingCart.defaultProps = {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">17. Override Default Props</span></summary>
+<details><summary><b>17. Override Default Props</b></summary>
 
 The ability to set default props is a useful feature in React. The way to override the default props is to explicitly set the prop values for a component.
 
@@ -950,7 +950,7 @@ class ShoppingCart extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">18. Use PropTypes to Define the Props You Expect</span></summary>
+<details><summary><b>18. Use PropTypes to Define the Props You Expect</b></summary>
 
 React provides useful type-checking features to verify that components receive props of the correct type. For example, your application makes an API call to retrieve data that you expect to be in an array, which is then passed to a component as a prop. You can set `propTypes` on your component to require the data to be of type `array`. This will throw a useful warning when the data is of any other type.
 
@@ -1019,7 +1019,7 @@ class ShoppingCart extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">19. Access Props Using this.props</span></summary>
+<details><summary><b>19. Access Props Using this.props</b></summary>
 
 The last several challenges covered the basic ways to pass props to child components. But what if the child component that you're passing a prop to is an ES6 class component, rather than a stateless functional component? The ES6 class component uses a slightly different convention to access props.
 
@@ -1106,7 +1106,7 @@ class ResetPassword extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">20. Review Using Props with Stateless Functional Components</span></summary>
+<details><summary><b>20. Review Using Props with Stateless Functional Components</b></summary>
 
 Except for the last challenge, you've been passing props to stateless functional components. These components act like pure functions. They accept props as input and return the same view every time they are passed the same props. You may be wondering what state is, and the next challenge will cover it in more detail. Before that, here's a review of the terminology for components.
 
@@ -1166,7 +1166,7 @@ Camper.propTypes = {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">21. Create a Stateful Component</span></summary>
+<details><summary><b>21. Create a Stateful Component</b></summary>
 
 One of the most important topics in React is `state`. State consists of any data your application needs to know about, that can change over time. You want your apps to respond to state changes and present an updated UI when necessary. React offers a nice solution for the state management of modern web applications.
 
@@ -1223,7 +1223,7 @@ class StatefulComponent extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">22. Render State in the User Interface</span></summary>
+<details><summary><b>22. Render State in the User Interface</b></summary>
 
 Once you define a component's initial state, you can display any part of it in the UI that is rendered. If a component is stateful, it will always have access to the data in `state` in its `render()` method. You can access the data with `this.state`.
 
@@ -1282,7 +1282,7 @@ class MyComponent extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">23. Render State in the User Interface Another Way</span></summary>
+<details><summary><b>23. Render State in the User Interface Another Way</b></summary>
 
 There is another way to access `state` in a component. In the `render()` method, before the `return` statement, you can write JavaScript directly. For example, you could declare functions, access data from `state` or `props`, perform computations on this data, and so on. Then, you can assign any data to variables, which you have access to in the `return` statement.
 
@@ -1341,7 +1341,7 @@ class MyComponent extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">24. Set State with this.setState</span></summary>
+<details><summary><b>24. Set State with this.setState</b></summary>
 
 The previous challenges covered component `state` and how to initialize state in the `constructor`. There is also a way to change the component's `state`. React provides a method for updating component `state` called `setState`. You call the `setState` method within your component class like so: `this.setState()`, passing in an object with key-value pairs. The keys are your state properties and the values are the updated state data. For instance, if we were storing a `username` in state and wanted to update it, it would look like this:
 
@@ -1414,7 +1414,7 @@ class MyComponent extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">25. Bind 'this' to a Class Method</span></summary>
+<details><summary><b>25. Bind 'this' to a Class Method</b></summary>
 
 In addition to setting and updating `state`, you can also define methods for your component class. A class method typically needs to use the `this` keyword so it can access properties on the class (such as `state` and `props`) inside the scope of the method. There are a few ways to allow your class methods to access `this`.
 
@@ -1491,7 +1491,7 @@ class MyComponent extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">26. Use State to Toggle an Element</span></summary>
+<details><summary><b>26. Use State to Toggle an Element</b></summary>
 
 You can use `state` in React applications in more complex ways than what you've seen so far. One example is to monitor the status of a value, then render the UI conditionally based on this value. There are several different ways to accomplish this, and the code editor shows one method.
 
@@ -1585,7 +1585,7 @@ class MyComponent extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">27. Write a Simple Counter</span></summary>
+<details><summary><b>27. Write a Simple Counter</b></summary>
 
 You can design a more complex stateful component by combining the concepts covered so far. These include initializing `state`, writing methods that set `state`, and assigning click handlers to trigger these methods.
 
@@ -1670,7 +1670,7 @@ class Counter extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">28. Create a Controlled Input</span></summary>
+<details><summary><b>28. Create a Controlled Input</b></summary>
 
 Your application may have more complex interactions between `state` and the rendered UI. For example, form control elements for text input, such as `input` and `textarea`, maintain their own state in the DOM as the user types. With React, you can move this mutable state into a React component's `state`. The user's input becomes part of the application `state`, so React controls the value of that input field. Typically, if you have React components with input fields the user can type into, it will be a controlled input form.
 
@@ -1749,7 +1749,7 @@ class ControlledInput extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">29. Create a Controlled Form</span></summary>
+<details><summary><b>29. Create a Controlled Form</b></summary>
 
 The last challenge showed that React can control the internal state for certain elements like `input` and `textarea`, which makes them controlled components. This applies to other form elements as well, including the regular HTML `form` element.
 
@@ -1847,7 +1847,7 @@ class MyForm extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">30. Pass State as Props to Child Components</span></summary>
+<details><summary><b>30. Pass State as Props to Child Components</b></summary>
 
 You saw a lot of examples that passed props to child JSX elements and child React components in previous challenges. You may be wondering where those props come from. A common pattern is to have a stateful component containing the `state` important to your app, that then renders child components. You want these components to have access to some pieces of that `state`, which are passed in as props.
 
@@ -1924,7 +1924,7 @@ class Navbar extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">31. Pass a Callback as Props</span></summary>
+<details><summary><b>31. Pass a Callback as Props</b></summary>
 
 You can pass `state` as props to child components, but you're not limited to passing data. You can also pass handler functions or any method that's defined on a React component to a child component. This is how you allow child components to interact with their parent components. You pass methods to a child just like a regular prop. It's assigned a name and you have access to that method name under `this.props` in the child component.
 
@@ -2050,7 +2050,7 @@ class RenderInput extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">32. Use the Lifecycle Method componentWillMount</span></summary>
+<details><summary><b>32. Use the Lifecycle Method componentWillMount</b></summary>
 
 React components have several special methods that provide opportunities to perform actions at specific points in the lifecycle of a component. These are called lifecycle methods, or lifecycle hooks, and allow you to catch components at certain points in time. This can be before they are rendered, before they update, before they receive props, before they unmount, and so on. Here is a list of some of the main lifecycle methods:
 
@@ -2109,7 +2109,7 @@ class MyComponent extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">33. Use the Lifecycle Method componentDidMount</span></summary>
+<details><summary><b>33. Use the Lifecycle Method componentDidMount</b></summary>
 
 Most web developers, at some point, need to call an API endpoint to retrieve data. If you're working with React, it's important to know where to perform this action.
 
@@ -2172,7 +2172,7 @@ class MyComponent extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">34. Add Event Listeners</span></summary>
+<details><summary><b>34. Add Event Listeners</b></summary>
 
 The `componentDidMount()` method is also the best place to attach any event listeners you need to add for specific functionality. React provides a synthetic event system which wraps the native event system present in browsers. This means that the synthetic event system behaves exactly the same regardless of the user's browser - even if the native events may behave differently between different browsers.
 
@@ -2263,7 +2263,7 @@ class MyComponent extends React.Component {
 {% endhighlight %}
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">35. Manage Updates with Lifecycle Methods</span></summary>
+<details><summary><b>35. Manage Updates with Lifecycle Methods</b></summary>
 
 Another lifecycle method is `componentWillReceiveProps()` which is called whenever a component is receiving new props. This method receives the new props as an argument, which is usually written as `nextProps`. You can use this argument and compare with `this.props` and perform actions before the component updates. For example, you may call `setState()` locally before the update is processed.
 
