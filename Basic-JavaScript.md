@@ -2123,7 +2123,7 @@ processed = processArg(7);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">54. Stand in Line</span></summary>
+<details><summary><b>54. Stand in Line</b></summary>
 
 In Computer Science a _queue_ is an abstract _Data Structure_ where items are kept in order. New items can be added at the back of the `queue` and old items are taken off from the front of the `queue`.
 
@@ -2169,7 +2169,7 @@ console.log("After: " + JSON.stringify(testArr));
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">55. Understanding Boolean Values</span></summary>
+<details><summary><b>55. Understanding Boolean Values</b></summary>
 
 Another data type is the _Boolean_. `Booleans` may only be one of two values: `true` or `false`. They are basically little on-off switches, where `true` is "on" and `false` is "off." These two states are mutually exclusive.
 
@@ -2205,7 +2205,7 @@ return true; // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">56. Use Conditional Logic with If Statements</span></summary>
+<details><summary><b>56. Use Conditional Logic with If Statements</b></summary>
 
 `If` statements are used to make decisions in code. The keyword `if` tells JavaScript to execute the code in the curly braces under certain conditions, defined in the parentheses. These conditions are known as `Boolean` conditions and they may only be `true` or `false`.
 
@@ -2290,7 +2290,7 @@ trueOrFalse(true);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">57. Comparison with the Equality Operator</span></summary>
+<details><summary><b>57. Comparison with the Equality Operator</b></summary>
 
 There are many _Comparison Operators_ in JavaScript. All of these operators return a boolean `true` or `false` value.
 
@@ -2349,7 +2349,7 @@ testEqual(10);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">58. Comparison with the Strict Equality Operator</span></summary>
+<details><summary><b>58. Comparison with the Strict Equality Operator</b></summary>
     
 Strict equality (`===`) is the counterpart to the equality operator (`==`). However, unlike the equality operator, which attempts to convert both values being compared to a common type, the strict equality operator does not perform a type conversion.
 
@@ -2397,7 +2397,7 @@ testStrict(10);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">59. Practice comparing different values</span></summary>
+<details><summary><b>59. Practice comparing different values</b></summary>
 
 In the last two challenges, we learned about the equality operator (`==`) and the strict equality operator (`===`). Let's do a quick review and practice using these operators some more.
 
@@ -2451,7 +2451,7 @@ compareEquality(10, "10");
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">60. Comparison with the Inequality Operator</span></summary>
+<details><summary><b>60. Comparison with the Inequality Operator</b></summary>
 
 The inequality operator (`!=`) is the opposite of the equality operator. It means "Not Equal" and returns `false` where equality would return `true` and _vice versa_. Like the equality operator, the inequality operator will convert data types of values while comparing.
 
@@ -2498,7 +2498,7 @@ testNotEqual(10);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">61. Comparison with the Strict Inequality Operator</span></summary>
+<details><summary><b>61. Comparison with the Strict Inequality Operator</b></summary>
 
 The strict inequality operator (`!==`) is the logical opposite of the strict equality operator. It means "Strictly Not Equal" and returns `false` where strict equality would return `true` and _vice versa_. Strict inequality will not convert data types.
 
@@ -2551,7 +2551,7 @@ testStrictNotEqual(10);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">62. Comparison with the Greater Than Operator</span></summary>
+<details><summary><b>62. Comparison with the Greater Than Operator</b></summary>
 
 The greater than operator (`>`) compares the values of two numbers. If the number to the left is greater than the number to the right, it returns `true`. Otherwise, it returns `false`.
 
@@ -2607,7 +2607,7 @@ testGreaterThan(10);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">63. Comparison with the Greater Than Or Equal To Operator</span></summary>
+<details><summary><b>63. Comparison with the Greater Than Or Equal To Operator</b></summary>
 
 The `greater than or equal to` operator (`>=`) compares the values of two numbers. If the number to the left is greater than or equal to the number to the right, it returns `true`. Otherwise, it returns `false`.
 
@@ -2662,7 +2662,7 @@ testGreaterOrEqual(10);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">64. Comparison with the Less Than Operator</span></summary>
+<details><summary><b>64. Comparison with the Less Than Operator</b></summary>
 
 The _less than_ operator (`<`) compares the values of two numbers. If the number to the left is less than the number to the right, it returns `true`. Otherwise, it returns `false`. Like the equality operator, _less than_ operator converts data types while comparing.
 
@@ -2717,7 +2717,7 @@ testLessThan(10);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">65. Comparison with the Less Than Or Equal To Operator</span></summary>
+<details><summary><b>65. Comparison with the Less Than Or Equal To Operator</b></summary>
     
 The `less than or equal to` operator (`<=`) compares the values of two numbers. If the number to the left is less than or equal to the number to the right, it returns `true`. If the number on the left is greater than the number on the right, it returns `false`. Like the equality operator, `less than or equal to` converts data types.
 
@@ -2772,7 +2772,7 @@ testLessOrEqual(10);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">66. Comparisons with the Logical And Operator</span></summary>
+<details><summary><b>66. Comparisons with the Logical And Operator</b></summary>
 
 Sometimes you will need to test more than one thing at a time. The _logical and_ operator (`&&`) returns `true` if and only if the _operands_ to the left and right of it are true.
 
@@ -2837,7 +2837,7 @@ testLogicalAnd(10);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">67. Comparisons with the Logical Or Operator</span></summary>
+<details><summary><b>67. Comparisons with the Logical Or Operator</b></summary>
 
 The _logical or_ operator (`||`) returns `true` if either of the _operands_ is `true`. Otherwise, it returns `false`.
 
@@ -2907,7 +2907,7 @@ testLogicalOr(15);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">68. Introducing Else Statements</span></summary>
+<details><summary><b>68. Introducing Else Statements</b></summary>
 
 When a condition for an `if` statement is true, the block of code following it is executed. What about when that condition is false? Normally nothing would happen. With an `else` statement, an alternate block of code can be executed.
 
@@ -2968,7 +2968,7 @@ testElse(4);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">69. Introducing Else If Statements</span></summary>
+<details><summary><b>69. Introducing Else If Statements</b></summary>
 
 If you have multiple conditions that need to be addressed, you can chain `if` statements together with `else if` statements.
 
@@ -3025,7 +3025,7 @@ testElseIf(7);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">70. Logical Order in If Else Statements</span></summary>
+<details><summary><b>70. Logical Order in If Else Statements</b></summary>
 
 Order is important in `if`, `else if` statements.
 
@@ -3105,7 +3105,7 @@ orderMyLogic(7);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">71. Chaining If Else Statements</span></summary>
+<details><summary><b>71. Chaining If Else Statements</b></summary>
 
 `if/else` statements can be chained together for complex logic. Here is _pseudocode_ of multiple chained `if` /`else if` statements:
 
@@ -3167,7 +3167,7 @@ testSize(7);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">72. Golf Code</span></summary>
+<details><summary><b>72. Golf Code</b></summary>
 
 In the game of golf each hole has a `par` meaning the average number of `strokes` a golfer is expected to make in order to sink the ball in a hole to complete the play. Depending on how far above or below `par` your `strokes` are, there is a different nickname.
 
@@ -3228,7 +3228,7 @@ golfScore(5, 4);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">73. Selecting from Many Options with Switch Statements</span></summary>
+<details><summary><b>73. Selecting from Many Options with Switch Statements</b></summary>
 
 If you have many options to choose from, use a `switch` statement. A `switch` statement tests a value and can have many `case` statements which define various possible values. Statements are executed from the first matched `case` value until a `break` is encountered.
 
@@ -3303,7 +3303,7 @@ caseInSwitch(1);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">74. Adding a Default Option in Switch Statements</span></summary>
+<details><summary><b>74. Adding a Default Option in Switch Statements</b></summary>
 
 In a `switch` statement you may not be able to specify all possible values as `case` statements. Instead, you can add the `default` statement which will be executed if no matching `case` statements are found. Think of it like the final `else` statement in an `if/else` chain.
 
