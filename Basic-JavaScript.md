@@ -853,7 +853,7 @@ var myStr = "FirstLine\n\t\\SecondLine\nThirdLine"; // Change this line
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">25. Concatenating Strings with Plus Operator</span></summary>
+<details><summary><b>25. Concatenating Strings with Plus Operator</b></summary>
 
 In JavaScript, when the `+` operator is used with a `String` value, it is called the _concatenation_ operator. You can build a new string out of other strings by _concatenating_ them together.
 
@@ -891,7 +891,7 @@ var myStr = "This is the start. " + "This is the end.";
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">26. Concatenating Strings with the Plus Equals Operator</span></summary>
+<details><summary><b>26. Concatenating Strings with the Plus Equals Operator</b></summary>
 
 We can also use the `+=` operator to _concatenate_ a string onto the end of an existing string variable. This can be very helpful to break a long string over several lines.
 
@@ -926,7 +926,7 @@ myStr += "This is the second sentence.";
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">27. Constructing Strings with Variables</span></summary>
+<details><summary><b>27. Constructing Strings with Variables</b></summary>
 
 Sometimes you will need to build a string, [Mad Libs](https://en.wikipedia.org/wiki/Mad_Libs) style. By using the concatenation operator (`+`), you can insert one or more variables into a string you're building.
 
@@ -957,7 +957,7 @@ var myStr = "My name is " + myName + " and I am well!";
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">28. Appending Variables to Strings</span></summary>
+<details><summary><b>28. Appending Variables to Strings</b></summary>
 
 Just as we can build a string over multiple lines out of string _literals_, we can also append variables to a string using the plus equals (`+=`) operator.
 
@@ -993,7 +993,7 @@ myStr += someAdjective;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">29. Find the Length of a String</span></summary>
+<details><summary><b>29. Find the Length of a String</b></summary>
 
 You can find the length of a `String` value by writing `.length` after the string variable or string literal.
 
@@ -1040,7 +1040,7 @@ lastNameLength = lastName.length;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">30. Use Bracket Notation to Find the First Character in a String</span></summary>
+<details><summary><b30. Use Bracket Notation to Find the First Character in a String</b></summary>
 
 `Bracket notation` is a way to get a character at a specific `index` within a string.
 
@@ -1088,7 +1088,7 @@ firstLetterOfLastName = lastName[0];
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">31. Understand String Immutability</span></summary>
+<details><summary><b>31. Understand String Immutability</b></summary>
 
 In JavaScript, `String` values are _immutable_, which means that they cannot be altered once created.
 
@@ -1131,7 +1131,7 @@ myStr = "Hello World"; // Fix Me
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">32. Use Bracket Notation to Find the Nth Character in a String</span></summary>
+<details><summary><b>32. Use Bracket Notation to Find the Nth Character in a String</b></summary>
 
 You can also use _bracket notation_ to get the character at other positions within a string.
 
@@ -1171,7 +1171,7 @@ var thirdLetterOfLastName = lastName[2];
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">33. Use Bracket Notation to Find the Last Character in a String</span></summary>
+<details><summary><b>33. Use Bracket Notation to Find the Last Character in a String</b></summary>
 
 In order to get the last letter of a string, you can subtract one from the string's length.
 
@@ -1211,7 +1211,7 @@ var lastLetterOfLastName = lastName[lastName.length - 1];
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">34. Use Bracket Notation to Find the Nth-to-Last Character in a String</span></summary>
+<details><summary><b>34. Use Bracket Notation to Find the Nth-to-Last Character in a String</b></summary>
 
 You can use the same principle we just used to retrieve the last character in a string to retrieve the Nth-to-last character.
 
@@ -1251,7 +1251,7 @@ var secondToLastLetterOfLastName = lastName[lastName.length - 2];
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">35. Word Blanks</span></summary>
+<details><summary><b>35. Word Blanks</b></summary>
 
 We will now use our knowledge of strings to build a "[Mad Libs](https://en.wikipedia.org/wiki/Mad_Libs)" style word game we're calling "Word Blanks". You will create an (optionally humorous) "Fill in the Blanks" style sentence.
 
@@ -1300,7 +1300,7 @@ wordBlanks("dog", "big", "ran", "quickly");
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">36. Store Multiple Values in one Variable using JavaScript Arrays</span></summary>
+<details><summary><b>36. Store Multiple Values in one Variable using JavaScript Arrays</b></summary>
 
 With JavaScript `array` variables, we can store several pieces of data in one place.
 
@@ -1334,7 +1334,7 @@ var myArray = ["Ana", 21];
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">37. Nest one Array within Another Array</span></summary>
+<details><summary><b>37. Nest one Array within Another Array</b></summary>
 
 You can also nest arrays within other arrays, like this: `[["Bulls", 23], ["White Sox", 45]]`. This is also called a _Multi-dimensional Array_.
 
@@ -1361,7 +1361,7 @@ var myArray = [["hello", 33], ["something"], 11];
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">38. Access Array Data with Indexes</span></summary>
+<details><summary><b>38. Access Array Data with Indexes</b></summary>
 
 We can access the data inside arrays using `indexes`.
 
@@ -1408,7 +1408,7 @@ var myData = myArray[0];
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">39. Modify Array Data With Indexes</span></summary>
+<details><summary><b>39. Modify Array Data With Indexes</b></summary>
 
 Unlike strings, the entries of arrays are _mutable_ and can be changed freely.
 
@@ -1452,7 +1452,7 @@ myArray[0] = 45;
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">40. Access Multi-Dimensional Arrays With Indexes</span></summary>
+<details><summary><b>40. Access Multi-Dimensional Arrays With Indexes</b></summary>
 
 One way to think of a _multi-dimensional_ array, is as an _array of arrays_. When you use brackets to access your array, the first set of brackets refers to the entries in the outer-most (the first level) array, and each additional pair of brackets refers to the next level of entries inside.
 
@@ -1496,7 +1496,7 @@ var myData = myArray[2][1];
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">41. Manipulate Arrays With push()</span></summary>
+<details><summary><b>41. Manipulate Arrays With push()</b></summary>
 
 An easy way to append data to the end of an array is via the `push()` function.
 
@@ -1540,7 +1540,7 @@ myArray.push(["dog", 3]);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">42. Manipulate Arrays With pop()</span></summary>
+<details><summary><b>42. Manipulate Arrays With pop()</b></summary>
 
 Another way to change the data in an array is with the `.pop()` function.
 
@@ -1588,7 +1588,7 @@ var removedFromMyArray = myArray.pop();
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">43. Manipulate Arrays With shift()</span></summary>
+<details><b>43. Manipulate Arrays With shift()</b></summary>
 
 `pop()` always removes the last element of an array. What if you want to remove the first?
 
@@ -1627,7 +1627,7 @@ var removedFromMyArray = myArray.shift();
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">44. Manipulate Arrays With unshift()</span></summary>
+<details><summary><b>44. Manipulate Arrays With unshift()</b></summary>
     
 Not only can you `shift` elements off of the beginning of an array, you can also `unshift` elements to the beginning of an array i.e. add elements in front of the array.
 
@@ -1669,7 +1669,7 @@ myArray.unshift(["Paul", 35]);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">45. Shopping List</span></summary>
+<details><summary><b>45. Shopping List</b></summary>
 
 Create a shopping list in the variable `myList`. The list should be a multi-dimensional array containing several sub-arrays.
 
@@ -1690,7 +1690,7 @@ var myList = [["Chocolate bar", 15], ["Honey", 3], ["Milk", 45], ["Oil", 32], ["
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">46. Write Reusable JavaScript with Functions</span></summary>
+<details><summary><b>46. Write Reusable JavaScript with Functions</b></summary>
 
 In JavaScript, we can divide up our code into reusable parts called _functions_.
 
@@ -1743,7 +1743,7 @@ reusableFunction();
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">47. Passing Values to Functions with Arguments</span></summary>
+<details><summary><b>47. Passing Values to Functions with Arguments</b></summary>
 
 _Parameters_ are variables that act as placeholders for the values that are to be input to a function when it is called. When a function is defined, it is typically defined along with one or more parameters. The actual values that are input (or "_passed_") into a function when it is called are known as _arguments_.
 
@@ -1794,7 +1794,7 @@ functionWithArgs(2, 5);
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">48. Global Scope and Functions</span></summary>
+<details><summary><b>48. Global Scope and Functions</b></summary>
 
 In JavaScript, _scope_ refers to the visibility of variables. Variables which are defined outside of a function block have _Global_ scope. This means, they can be seen everywhere in your JavaScript code.
 
@@ -1853,7 +1853,7 @@ function fun2() {
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">49. Local Scope and Functions</span></summary>
+<details><summary><b>49. Local Scope and Functions</b></summary>
 
 Variables which are declared within a function, as well as the function parameters have _local_ scope. That means, they are only visible within that function.
 
@@ -1909,7 +1909,7 @@ myLocalScope();
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">50. Global vs. Local Scope in Functions</span></summary>
+<details><summary><b>50. Global vs. Local Scope in Functions</b></summary>
 
 It is possible to have both _local_ and _global_ variables with the same name. When you do this, the `local` variable takes precedence over the `global` variable.
 
@@ -1964,7 +1964,7 @@ myOutfit();
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">51. Return a Value from a Function with Return</span></summary>
+<details><summary><b>51. Return a Value from a Function with Return</b></summary>
 
 We can pass values into a function with _arguments_. You can use a `return` statement to send a value back out of a function.
 
@@ -2012,7 +2012,7 @@ console.log(minusSeven(10));
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">52. Understanding Undefined Value returned from a Function</span></summary>
+<details><summary><b>52. Understanding Undefined Value returned from a Function</b></summary>
 
 A function can include the `return` statement but it does not have to. In the case that the function doesn't have a `return` statement, when you call it, the function processes the inner code but the returned value is `undefined`.
 
@@ -2065,7 +2065,7 @@ var returnedValue = addFive();
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">53. Assignment with a Returned Value</span></summary>
+<details><summary><b>53. Assignment with a Returned Value</b></summary>
 
 If you'll recall from our discussion of [Storing Values with the Assignment Operator](https://learn.freecodecamp.org/javascript-algorithms-and-data-structures/basic-javascript/storing-values-with-the-assignment-operator/), everything to the right of the equal sign is resolved before the value is assigned. This means we can take the return value of a function and assign it to a variable.
 
