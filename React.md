@@ -229,7 +229,6 @@ const JSX = (
     <hr />    
   </div>
 );
-{
 ```
 </details>
 
