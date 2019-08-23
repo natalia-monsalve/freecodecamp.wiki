@@ -1,5 +1,3 @@
-# Front End Libraries Certification (300 hours)
-## React
 ### Introduction to the React Challenges
 
 <details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">1. Create a Simple JSX Element</span></summary>
@@ -18,9 +16,9 @@ It's worth noting that under the hood the challenges are calling `ReactDOM.rende
 
 **Instructions:** The current code uses JSX to assign a `div` element to the constant `JSX`. Replace the `div` with an `h1` element and add the text `Hello JSX!` inside it.
 
-{% highlight jsx %}
+```JSX
 const JSX = <div></div>;
-{% endhighlight %}
+```
 
 **My Solution:**
 
