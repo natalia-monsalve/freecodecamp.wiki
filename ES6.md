@@ -546,7 +546,7 @@ console.log(increment(5)); // returns 6
 ```
 </details>
 
-<details markdown="1"><summary><span style="font-size:1.15em; font-weight:bold;">10. Use the Rest Operator with Function Parameters</span></summary>
+<details><summary><b>10. Use the Rest Operator with Function Parameters</b></summary>
 
 In order to help us create more flexible functions, ES6 introduces the _rest operator_ for function parameters. With the rest operator, you can create functions that take a variable number of arguments. These arguments are stored in an array that can be accessed later from inside the function.
 
