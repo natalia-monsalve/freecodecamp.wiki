@@ -30,6 +30,7 @@ const JSX = <div></div>;
 const JSX = <h1>Hello JSX!</h1>;
 {% endhighlight %}
 ```
+</details>
 
 <details><summary><b>2. Create a Complex JSX Element</b></summary>
 
