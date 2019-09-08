@@ -66,7 +66,7 @@ When we define a simple array as seen below, there are 3 items in it:
 let ourArray = ["a", "b", "c"];
 ```
 
-In an array, each array item has an _index_. This index doubles as the position of that item in the array, and how you reference it. However, it is important to note, that JavaScript arrays are _zero-indexed_, meaning that the first element of an array is actually at the **zeroth** position, not the first.
+In an array, each array item has an _index_. This index doubles as the position of that item in the array, and how you reference it. However, it is important to note, that JavaScript arrays are _zero-indexed_, meaning that the first element of an array is actually at the **_zeroth_** position, not the first.
 
 In order to retrieve an element from an array we can enclose an index in brackets and append it to the end of an array, or more commonly, to a variable which references an array object. This is known as _bracket notation_.
 
