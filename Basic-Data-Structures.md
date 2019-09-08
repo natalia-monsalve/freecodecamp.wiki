@@ -257,7 +257,7 @@ console.log(sumOfTen([2, 5, 1, 5, 2, 1]));
 ```javascript
 function sumOfTen(arr) {
   // change code below this line
-  
+  arr.splice(1, 2);
   // change code above this line
   return arr.reduce((a, b) => a + b);
 }
@@ -266,3 +266,5 @@ function sumOfTen(arr) {
 console.log(sumOfTen([2, 5, 1, 5, 2, 1]));
 ```
 </details>
+
+<details><summary><b>6. Remove Items Using splice()</b></summary>
