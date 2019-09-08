@@ -52,6 +52,6 @@ let yourArray; // change this line
 **My Solution:**
 
 ```javascript
-let yourArray; // change this line
+let yourArray = ['a', 3, true, '4', undefined, null]; // change this line
 ```
 </details>
