@@ -863,7 +863,9 @@ let foods = {
 };
 
 // change code below this line
-
+delete foods.oranges;
+delete foods.plums;
+delete foods.strawberries;
 // change code above this line
 
 console.log(foods);
