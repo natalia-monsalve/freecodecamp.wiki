@@ -203,8 +203,8 @@ console.log(popShift(['challenge', 'is', 'not', 'complete']));
 
 ```javascript
 function popShift(arr) {
-  let popped; // change this line
-  let shifted; // change this line
+  let popped = arr.pop(); // change this line
+  let shifted = arr.shift(); // change this line
   return [shifted, popped];
 }
 
