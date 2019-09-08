@@ -809,10 +809,12 @@ let foods = {
 
 function checkInventory(scannedItem) {
   // change code below this line
-
+  return foods[scannedItem];
 }
 
 // change code below this line to test different cases:
 console.log(checkInventory("apples"));
 ```
 </details>
+
+<details><summary><b>16. Access Property Names with Bracket Notation</b></summary>
