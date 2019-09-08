@@ -445,7 +445,7 @@ console.log(spreadOut());
 ```javascript
 function spreadOut() {
   let fragment = ['to', 'code'];
-  let sentence; // change this line
+  let sentence = ['learning', ...fragment, 'is', 'fun']; // change this line
   return sentence;
 }
 
@@ -453,3 +453,5 @@ function spreadOut() {
 console.log(spreadOut());
 ```
 </details>
+
+<details><summary><b>10. Combine Arrays with the Spread Operator</b></summary>
