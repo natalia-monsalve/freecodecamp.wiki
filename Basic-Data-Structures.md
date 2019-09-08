@@ -14,7 +14,7 @@ console.log(simpleArray.length);
 
 All array's have a length property, which as shown above, can be very easily accessed with the syntax `Array.length`.
 
-A more complex implementation of an array can be seen below. This is known as a _multi-dimensional array_, or an array that contains other arrays. Notice that this array also contains JavaScript objects, which we will examine very closely in our next section, but for now, all you need to know is that arrays are also capable of storing complex objects.
+A more complex implementation of an array can be seen below. This is known as a _multi-dimensional array_, or an array that contains other arrays. Notice that this array also contains JavaScript _objects_, which we will examine very closely in our next section, but for now, all you need to know is that arrays are also capable of storing complex objects.
 
 ```
 let complexArray = [
