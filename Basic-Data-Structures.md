@@ -44,4 +44,14 @@ let complexArray = [
 ---
 
 We have defined a variable called `yourArray`. Complete the statement by assigning an array of at least 5 elements in length to the `yourArray` variable. Your array should contain at least one _string_, one _number_, and one _boolean_.
+
+```javascript
+let yourArray; // change this line
+```
+
+**My Solution:**
+
+```javascript
+let yourArray; // change this line
+```
 </details>
