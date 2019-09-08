@@ -720,7 +720,7 @@ let nestedObject = {
 
 ---
 
-Here we've defined an object, `userActivity`, which includes another object nested within it. You can modify properties on this nested object in the same way you modified properties in the last challenge. Set the value of the `onlinekey` to `45`.
+Here we've defined an object, `userActivity`, which includes another object nested within it. You can modify properties on this nested object in the same way you modified properties in the last challenge. Set the value of the `online` key to `45`.
 
 ```javascript
 let userActivity = {
