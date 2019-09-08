@@ -939,7 +939,7 @@ let users = {
 
 function isEveryoneHere(obj) {
   // change code below this line
-
+  return obj.hasOwnProperty('Alan' || 'Jeff' || 'Sarah' || 'Ryan') ? true : false;
   // change code above this line
 }
 
