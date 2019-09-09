@@ -61,7 +61,16 @@ reverseString("hello");
 
 ```javascript
 function reverseString(str) {
-  return str;
+  let revArr = [];
+  let arr = [];
+  let letter = "";
+  arr = str.split("");
+  for (let i = 0; i < str.length; i++) {
+    letter = arr[i];
+    revArr.unshift(letter);
+    console.log("revArr = " + revArr);
+  }
+  return String(revArr.join(''));
 }
 
 reverseString("hello");
