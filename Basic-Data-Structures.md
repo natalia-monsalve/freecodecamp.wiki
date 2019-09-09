@@ -1025,7 +1025,14 @@ let users = {
 
 function countOnline(obj) {
   // change code below this line
-
+  let count = 0;
+  for (let user in obj) {
+    console.log(user);
+    if (obj[user]['online'] == true) {
+      count++;    
+    }
+  }
+  return count;
   // change code above this line
 }
 
