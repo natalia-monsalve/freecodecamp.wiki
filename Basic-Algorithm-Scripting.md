@@ -10,4 +10,4 @@ In this section we will learn to solve basic algorithm problems using JavaScript
 
 If you get stuck, try using `console.log()` to log variable values to the console. This will help to debug problems.
 
-<details><summary><b>1. Use an Array to Store a Collection of Data</b></summary>
+<details><summary><b>1. Convert Celsius to Fahrenheit</b></summary>
