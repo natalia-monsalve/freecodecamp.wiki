@@ -6,7 +6,7 @@ To make solving problems easier, it can be helpful to break them down into many 
 
 In this section we will learn to solve basic algorithm problems using JavaScript. This will help you improve your problem solving skills and prepare you to later solve more complex problems.
 
-##### Hint
+#### Hint
 
 If you get stuck, try using `console.log()` to log variable values to the console. This will help to debug problems.
 
