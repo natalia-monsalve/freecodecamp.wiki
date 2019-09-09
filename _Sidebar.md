@@ -14,7 +14,7 @@
 3. [Regular Expressions](https://github.com/NatMon/freecodecamp/wiki/Regular-Expressions)
 4. [Debugging](https://github.com/NatMon/freecodecamp/wiki/Debugging) 
 5. [Basic Data Structures](https://github.com/NatMon/freecodecamp/wiki/Basic-Data-Structures)
-6. Basic Algorithm Scripting
+6. [Basic Algorithm Scripting](https://github.com/NatMon/freecodecamp/wiki/Basic-Algorithm-Scripting)
 7. Object Oriented Programming
 8. Functional Programming
 9. Intermediate Algorithm Scripting
