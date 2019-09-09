@@ -38,3 +38,32 @@ function convertToF(celsius) {
 convertToF(30);
 ```
 </details>
+
+<details><summary><b>2. Reverse a String</b></summary>
+
+Reverse the provided string.
+
+You may need to turn the string into an array before you can reverse it.
+
+Your result must be a string.
+
+Remember to use Read-Search-Ask if you get stuck. Write your own code.
+
+```javascript
+function reverseString(str) {
+  return str;
+}
+
+reverseString("hello");
+```
+
+**My Solution:**
+
+```javascript
+function reverseString(str) {
+  return str;
+}
+
+reverseString("hello");
+```
+</details>
