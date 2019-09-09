@@ -103,7 +103,19 @@ factorialize(5);
 
 ```javascript
 function factorialize(num) {
-  return num;
+  if (num === 0) {
+    return 1;
+  }
+  let sum = 0;
+  for (let i = 1; i < num; i++) {
+    if (sum === 0) {
+      sum = i * (i + 1);
+    }
+    else {
+      sum = sum * (i + 1);
+    }
+  }
+  return sum;
 }
 
 factorialize(5);
