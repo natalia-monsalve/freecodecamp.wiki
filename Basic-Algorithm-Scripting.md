@@ -121,3 +121,30 @@ function factorialize(num) {
 factorialize(5);
 ```
 </details>
+
+<details><summary><b>4. Find the Longest Word in a String</b></summary>
+
+Return the length of the longest word in the provided sentence.
+
+Your response should be a number.
+
+Remember to use [Read-Search-Ask](https://www.freecodecamp.org/forum/t/how-to-get-help-when-you-are-stuck-coding/19514) if you get stuck. Write your own code.
+
+```javascript
+function findLongestWordLength(str) {
+  return str.length;
+}
+
+findLongestWordLength("The quick brown fox jumped over the lazy dog");
+```
+
+**My Solution:**
+
+```javascript
+function findLongestWordLength(str) {
+  return str.length;
+}
+
+findLongestWordLength("The quick brown fox jumped over the lazy dog");
+```
+</details>
