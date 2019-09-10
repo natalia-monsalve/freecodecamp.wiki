@@ -68,7 +68,6 @@ function reverseString(str) {
   for (let i = 0; i < str.length; i++) {
     letter = arr[i];
     revArr.unshift(letter);
-    console.log("revArr = " + revArr);
   }
   return String(revArr.join(''));
 }
