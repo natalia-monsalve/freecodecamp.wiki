@@ -7,3 +7,39 @@ As its name implies, object oriented programming organizes code into object defi
 The object structure makes it flexible within a program. Objects can transfer information by calling and passing data to another object's methods. Also, new classes can receive, or inherit, all the features from a base or parent class. This helps to reduce repeated code.
 
 Your choice of programming approach depends on a few factors. These include the type of problem, as well as how you want to structure your data and algorithms. This section covers object oriented programming principles in JavaScript.
+
+<details><summary><b>1. Create a Basic JavaScript Object</b></summary>
+
+Think about things people see everyday, like cars, shops, and birds. These are all `objects`: tangible things people can observe and interact with.
+
+What are some qualities of these `objects`? A car has wheels. Shops sell items. Birds have wings.
+
+These qualities, or `properties`, define what makes up an `object`. Note that similar `objects` share the same `properties`, but may have different values for those `properties`. For example, all cars have wheels, but not all cars have the same number of wheels.
+
+`Objects` in JavaScript are used to model real-world objects, giving them `properties` and behavior just like their real-world counterparts. Here's an example using these concepts to create a `duck` `object`:
+
+```
+let duck = {
+  name: "Aflac",
+  numLegs: 2
+};
+```
+
+This `duck` `object` has two property/value pairs: a `name` of "Aflac" and a `numLegs` of 2.
+
+---
+
+Create a `dog` `object` with `name` and `numLegs` properties, and set them to a string and a number, respectively.
+
+```javascript
+let dog = {
+  
+};
+```
+
+**My Solution:**
+
+let dog = {
+  name: "Bob",
+  numLegs: 4
+};
