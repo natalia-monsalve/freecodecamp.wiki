@@ -43,3 +43,4 @@ let dog = {
   name: "Bob",
   numLegs: 4
 };
+</details>
