@@ -453,5 +453,14 @@ function Bird(name) {
 let canary = new Bird("Tweety");
 let ownProps = [];
 // Add your code below this line
+for (let property in canary) {
+  if (canary.hasOwnProperty(property)) {
+    ownProps.push(property);
+  }
+}
+
+console.log(ownProps);
 ```
 </details>
+
+<details><summary><b>10. </b></summary>
