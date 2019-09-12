@@ -211,6 +211,12 @@ Create a `constructor`, `Dog`, with properties `name`, `color`, and `numLegs` th
 
 **My Solution:**
 ```javascript
-
+function Dog() {
+  this.name = "Bella";
+  this.color = "golden";
+  this.numLegs = 4;
+}
 ```
 </details>
+
+<details><summary><b>6. Define a Constructor Function</b></summary>
