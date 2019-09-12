@@ -273,5 +273,6 @@ function Dog() {
   this.numLegs = 4;
 }
 // Add your code below this line
+let hound = new Dog();
 ```
 </details>
