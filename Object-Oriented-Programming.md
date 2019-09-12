@@ -328,8 +328,14 @@ function Dog() {
 **My Solution:**
 
 ```javascript
-function Dog() {
-  
+function Dog(name, color) {
+  this.name = name;
+  this.color = color;
+  this.numLegs = 4;
 }
+
+let terrier = new Dog("Snowball", "white");
 ```
 </details>
+
+<details><summary><b>8. Verify an Object's Constructor with instanceof</b></summary>
