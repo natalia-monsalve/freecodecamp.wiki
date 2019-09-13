@@ -1563,7 +1563,11 @@ Here `getHachedEggCount` is a privileged method, because it has access to the pr
 Change how `weight` is declared in the `Bird` function so it is a private variable. Then, create a method `getWeight` that returns the value of `weight`.
 
 ```javascript
-
+function Bird() {
+  this.weight = 15;
+  
+  
+}
 ```
 
 **My Solution:**
