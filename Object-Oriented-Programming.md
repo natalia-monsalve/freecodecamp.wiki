@@ -638,7 +638,7 @@ function joinDogFraternity(candidate) {
 }
 ```
 
-**My Solutions:**
+**My Solution:**
 
 ```javascript
 function Dog(name) {
