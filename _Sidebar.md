@@ -16,7 +16,7 @@
 5. [Basic Data Structures](https://github.com/NatMon/freecodecamp/wiki/Basic-Data-Structures)
 6. [Basic Algorithm Scripting](https://github.com/NatMon/freecodecamp/wiki/Basic-Algorithm-Scripting)
 7. [Object Oriented Programming](https://github.com/NatMon/freecodecamp/wiki/Object-Oriented-Programming)
-8. Functional Programming
+8. [Functional Programming](https://github.com/NatMon/freecodecamp/wiki/Functional-Programming)
 9. Intermediate Algorithm Scripting
 10. JavaScript Algorithms and Data Structures Projects
 
