@@ -1663,7 +1663,7 @@ duck.glide();
 
 ---
 
-Create a `module` named `funModule` to wrap the two `mixins `isCuteMixin` and `singMixin`. `funModule` should return an object.
+Create a `module` named `funModule` to wrap the two `mixins` `isCuteMixin` and `singMixin`. `funModule` should return an object.
 
 ```javascript
 let isCuteMixin = function(obj) {
