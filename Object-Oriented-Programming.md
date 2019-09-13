@@ -1610,10 +1610,8 @@ makeNest();
 **My Solution:**
 
 ```javascript
-function makeNest() {
+(function () {
   console.log("A cozy nest is ready");
-}
-
-makeNest(); 
+})();
 ```
 </details>
