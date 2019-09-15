@@ -20,7 +20,7 @@ Functional programming is a style of programming where solutions are simple, iso
 
 Functional programming is about:
 
-<pre>1)</pre> Isolated functions - there is no dependence on the state of the program, which includes global variables that are subject to change
+1) Isolated functions - there is no dependence on the state of the program, which includes global variables that are subject to change
 
 2) Pure functions - the same input always gives the same output
 
