@@ -198,8 +198,8 @@ const getTea = (prepareTea, numOfCups) => {
 
 // Add your code below this line
 
-const tea4GreenTeamFCC = null; // :(
-const tea4BlackTeamFCC = null; // :(
+const tea4GreenTeamFCC = getTea(prepareGreenTea, 27); // :(
+const tea4BlackTeamFCC = getTea(prepareBlackTea, 13); // :(
 
 // Add your code above this line
 
