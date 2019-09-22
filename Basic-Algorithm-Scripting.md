@@ -227,3 +227,30 @@ function confirmEnding(str, target) {
 confirmEnding("Bastian", "n");
 ```
 </details>
+
+<details><summary><b>7. Repeat a String Repeat a String</b></summary>
+
+Repeat a given string `str` (first argument) for `num` times (second argument). Return an empty string if `num` is not a positive number.
+
+Remember to use [Read-Search-Ask](https://www.freecodecamp.org/forum/t/how-to-get-help-when-you-are-stuck-coding/19514) if you get stuck. Write your own code.
+
+```javascript
+function repeatStringNumTimes(str, num) {
+  // repeat after me
+  return str;
+}
+
+repeatStringNumTimes("abc", 3);
+```
+
+**My Solution:**
+
+```javascript
+function repeatStringNumTimes(str, num) {
+  // repeat after me
+  return str;
+}
+
+repeatStringNumTimes("abc", 3);
+```
+</details>
