@@ -263,3 +263,30 @@ function repeatStringNumTimes(str, num) {
 repeatStringNumTimes("abc", 3);
 ```
 </details>
+
+<details><summary><b>8. Truncate a String</b></summary>
+
+Truncate a string (first argument) if it is longer than the given maximum string length (second argument). Return the truncated string with a `...` ending.
+
+Remember to use [Read-Search-Ask](https://www.freecodecamp.org/forum/t/how-to-get-help-when-you-are-stuck-coding/19514) if you get stuck. Write your own code.
+
+```javascript
+function truncateString(str, num) {
+  // Clear out that junk in your trunk
+  return str;
+}
+
+truncateString("A-tisket a-tasket A green and yellow basket", 8);
+```
+
+**My Solution:**
+
+```javascript
+function truncateString(str, num) {
+  // Clear out that junk in your trunk
+  return str;
+}
+
+truncateString("A-tisket a-tasket A green and yellow basket", 8);
+```
+</details>
