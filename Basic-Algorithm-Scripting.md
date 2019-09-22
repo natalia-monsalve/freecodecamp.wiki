@@ -284,7 +284,8 @@ truncateString("A-tisket a-tasket A green and yellow basket", 8);
 ```javascript
 function truncateString(str, num) {
   // Clear out that junk in your trunk
-  return str;
+  newStr = str.slice(0, num);
+  return str.length <= num ? newStr : newStr + "...";
 }
 
 truncateString("A-tisket a-tasket A green and yellow basket", 8);
